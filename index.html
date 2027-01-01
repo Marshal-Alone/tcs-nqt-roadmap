@@ -3,55 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Interactive TCS NQT daily study roadmap for Aptitude, Reasoning, Verbal Ability, and Java coding with timers and progress tracking." />
-  <title>TCS NQT Interactive Study Roadmap</title>
+  <meta name="description" content="Minimalist daily TCS NQT study roadmap for Aptitude, Reasoning, Verbal Ability, and Java coding." />
+  <title>TCS NQT Roadmap</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div class="brand-block">
-        <h1>TCS NQT Study Roadmap</h1>
-        <p class="brand-sub">Daily plan for Aptitude (from zero) and Java Coding</p>
+  <div class="shell">
+    <header class="header">
+      <div class="header-left">
+        <h1>TCS NQT Roadmap</h1>
+        <span class="header-meta" id="global-stats">0/5 done</span>
       </div>
-      <div class="topbar-stats">
-        <div class="stat-pill">
-          <span>Days done</span>
-          <strong id="days-done-stat">0 / 1</strong>
+      <div class="header-right">
+        <div class="timer" aria-label="Study timer">
+          <span class="timer-val" id="timer-display">40:00</span>
+          <button type="button" class="btn-ghost" id="timer-toggle">Start</button>
+          <button type="button" class="btn-ghost" id="timer-reset">Reset</button>
         </div>
-        <div class="stat-pill">
-          <span>Tasks done</span>
-          <strong id="tasks-done-stat">0 / 5</strong>
-        </div>
-        <button type="button" class="btn-secondary" id="export-btn">Export progress</button>
+        <button type="button" class="btn-ghost" id="export-btn">Export</button>
       </div>
     </header>
 
-    <nav class="phase-bar" aria-label="Filter by phase">
-      <button type="button" class="phase-btn active" data-phase="all">All assigned days</button>
-      <button type="button" class="phase-btn" data-phase="1">Phase 1: Foundations</button>
-      <button type="button" class="phase-btn" data-phase="2">Phase 2: Word Problems &amp; DSA</button>
-      <button type="button" class="phase-btn" data-phase="3">Phase 3: Advanced</button>
-      <button type="button" class="phase-btn" data-phase="4">Phase 4: Mocks &amp; Revision</button>
+    <nav class="day-bar" aria-label="Day navigation">
+      <div class="day-bar-left">
+        <label for="day-select" class="sr-only">Select day</label>
+        <select id="day-select" class="day-select"></select>
+        <span class="day-time" id="day-total-time">2 h 45 min</span>
+      </div>
+      <div class="day-bar-right">
+        <button type="button" class="btn-ghost" id="prev-day-btn">Prev</button>
+        <button type="button" class="btn-ghost" id="next-day-btn">Next</button>
+      </div>
     </nav>
 
-    <main class="workspace">
-      <aside class="day-sidebar" aria-label="Daily schedule list">
-        <div class="sidebar-head">
-          <span>Daily schedule</span>
-          <span id="sidebar-count">1 day</span>
-        </div>
-        <div class="day-list" id="day-list"></div>
-      </aside>
-
-      <section class="day-panel" id="day-panel" aria-live="polite">
-        <noscript>
-          <div class="task-block">
-            <h2>JavaScript required</h2>
-            <p>Enable JavaScript to use the interactive 45-day TCS NQT roadmap, timer, and progress tracker.</p>
-          </div>
-        </noscript>
-      </section>
+    <main class="sheet" id="day-panel" aria-live="polite">
+      <noscript>
+        <div class="row">Enable JavaScript to use the interactive roadmap.</div>
+      </noscript>
     </main>
   </div>
 
