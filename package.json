@@ -1,0 +1,16 @@
+{
+  "name": "tcs-prep-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TCS Prep Tracker - Personal TCS NQT preparation app in Java",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "seed": "npm run seed --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

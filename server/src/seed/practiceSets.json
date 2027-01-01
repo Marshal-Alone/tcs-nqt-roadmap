@@ -1,0 +1,3154 @@
+[
+  {
+    "setId": "quant-checks",
+    "title": "Quant Foundation & Topic Checks (Q-*)",
+    "category": "quant",
+    "source": "TCS Prep 45-Day Plan",
+    "items": [
+      {
+        "id": "Q-ages",
+        "topic": "Ages",
+        "category": "quant",
+        "prompt": "A is 5 years older than B. Their ages sum to 35. Find both ages.",
+        "answer": "A = 20, B = 15",
+        "explanation": "Let B be x; 2x + 5 = 35."
+      },
+      {
+        "id": "Q-alg",
+        "topic": "Algebra",
+        "category": "quant",
+        "prompt": "Solve 3x + 4 = 19.",
+        "answer": "x = 5",
+        "explanation": "Subtract 4, then divide by 3."
+      },
+      {
+        "id": "Q-avg",
+        "topic": "Averages",
+        "category": "quant",
+        "prompt": "What is the mean of 7, 11, 16 and 18?",
+        "answer": "13",
+        "explanation": "The sum is 52; divide by four."
+      },
+      {
+        "id": "Q-bar",
+        "topic": "DI: bar charts",
+        "category": "quant",
+        "prompt": "A bar chart has A = 40, B = 55, C = 35 units. How much higher is B than C?",
+        "answer": "20 units",
+        "explanation": "55 - 35 = 20."
+      },
+      {
+        "id": "Q-boats",
+        "topic": "Boats and streams",
+        "category": "quant",
+        "prompt": "A boat moves at 10 km/h in still water and the stream is 2 km/h. Find its downstream speed.",
+        "answer": "12 km/h",
+        "explanation": "Add stream speed downstream."
+      },
+      {
+        "id": "Q-ci",
+        "topic": "Compound interest",
+        "category": "quant",
+        "prompt": "Find compound interest on 1,000 at 10% per year for 2 years, compounded annually.",
+        "answer": "210",
+        "explanation": "Amount is 1,000 × 1.1² = 1,210; subtract principal."
+      },
+      {
+        "id": "Q-cyc",
+        "topic": "Cyclicity",
+        "category": "quant",
+        "prompt": "What is the units digit of 7^5?",
+        "answer": "7",
+        "explanation": "Units digits cycle 7, 9, 3, 1; exponent 5 returns to the first."
+      },
+      {
+        "id": "Q-dec",
+        "topic": "Decimals",
+        "category": "quant",
+        "prompt": "Convert 0.35 to a fraction in lowest terms. Which is larger, 5/8 or 3/5?",
+        "answer": "7/20; 5/8",
+        "explanation": "35/100 reduces to 7/20. Cross-products are 25 and 24."
+      },
+      {
+        "id": "Q-decops",
+        "topic": "Decimal operations",
+        "category": "quant",
+        "prompt": "Calculate 1.2 + 0.35 and 2.5 × 0.4.",
+        "answer": "1.55; 1",
+        "explanation": "Align decimal places for addition. For multiplication, multiply as integers then restore the total decimal places."
+      },
+      {
+        "id": "Q-div",
+        "topic": "Divisibility",
+        "category": "quant",
+        "prompt": "Is 4,572 divisible by 9?",
+        "answer": "Yes",
+        "explanation": "The digit sum is 18, a multiple of 9."
+      },
+      {
+        "id": "Q-frac",
+        "topic": "Fractions",
+        "category": "quant",
+        "prompt": "Simplify 12/18, then add 2/3 + 1/4.",
+        "answer": "2/3; 11/12",
+        "explanation": "Divide numerator and denominator by 6. Use denominator 12 for the sum."
+      },
+      {
+        "id": "Q-fracops",
+        "topic": "Fraction operations",
+        "category": "quant",
+        "prompt": "Calculate 3/4 - 1/2, 2/3 × 3/5 and 3/4 ÷ 1/2.",
+        "answer": "1/4; 2/5; 3/2",
+        "explanation": "Use a common denominator for subtraction, multiply straight across, and multiply by the reciprocal for division."
+      },
+      {
+        "id": "Q-geom",
+        "topic": "Geometry",
+        "category": "quant",
+        "prompt": "Two angles of a triangle are 45° and 65°. Find the third.",
+        "answer": "70°",
+        "explanation": "Triangle angles sum to 180°."
+      },
+      {
+        "id": "Q-hcf",
+        "topic": "HCF and LCM",
+        "category": "quant",
+        "prompt": "Find HCF and LCM of 12 and 18.",
+        "answer": "6 and 36",
+        "explanation": "Prime factors: 12 = 2²×3, 18 = 2×3²."
+      },
+      {
+        "id": "Q-line",
+        "topic": "DI: line charts",
+        "category": "quant",
+        "prompt": "A line chart shows 80 visitors on Monday and 100 on Tuesday. Find the percentage increase.",
+        "answer": "25%",
+        "explanation": "Increase 20 divided by Monday's 80."
+      },
+      {
+        "id": "Q-log",
+        "topic": "Logarithms",
+        "category": "quant",
+        "prompt": "What is log base 2 of 32?",
+        "answer": "5",
+        "explanation": "2^5 = 32."
+      },
+      {
+        "id": "Q-mens2",
+        "topic": "2D mensuration",
+        "category": "quant",
+        "prompt": "Find the area of a rectangle 8 cm long and 5 cm wide.",
+        "answer": "40 cm²",
+        "explanation": "Area = length × width."
+      },
+      {
+        "id": "Q-mens3",
+        "topic": "3D mensuration",
+        "category": "quant",
+        "prompt": "Find the volume of a cube with side 4 cm.",
+        "answer": "64 cm³",
+        "explanation": "Volume = side cubed."
+      },
+      {
+        "id": "Q-mix",
+        "topic": "Mixtures and alligation",
+        "category": "quant",
+        "prompt": "Mix 2 L of 20% solution and 3 L of 40% solution. What is the concentration?",
+        "answer": "32%",
+        "explanation": "Pure solute is 0.4 + 1.2 = 1.6 L out of 5 L."
+      },
+      {
+        "id": "Q-mixed",
+        "topic": "DI: mixed charts",
+        "category": "quant",
+        "prompt": "A table shows 120 sales and a pie chart shows 25% online. How many sales were online?",
+        "answer": "30",
+        "explanation": "One quarter of 120."
+      },
+      {
+        "id": "Q-num",
+        "topic": "Number system",
+        "category": "quant",
+        "prompt": "What is the remainder when 47 is divided by 6?",
+        "answer": "5",
+        "explanation": "47 = 6 × 7 + 5."
+      },
+      {
+        "id": "Q-partner",
+        "topic": "Partnership",
+        "category": "quant",
+        "prompt": "A invests 2,000 for 6 months and B 3,000 for 4 months. Share a profit of 1,200.",
+        "answer": "600 each",
+        "explanation": "Their capital-month products are both 12,000."
+      },
+      {
+        "id": "Q-pct",
+        "topic": "Percentages",
+        "category": "quant",
+        "prompt": "A price rises from 200 to 230. What is the percentage increase?",
+        "answer": "15%",
+        "explanation": "Increase 30 divided by original 200, times 100."
+      },
+      {
+        "id": "Q-pie",
+        "topic": "DI: pie charts",
+        "category": "quant",
+        "prompt": "A pie chart represents 240 students. A 90° sector represents how many students?",
+        "answer": "60",
+        "explanation": "90/360 × 240 = 60."
+      },
+      {
+        "id": "Q-pipes",
+        "topic": "Pipes and cisterns",
+        "category": "quant",
+        "prompt": "A pipe fills a tank in 4 hours; a drain empties it in 12 hours. Both are open. How long to fill an empty tank?",
+        "answer": "6 hours",
+        "explanation": "Net filling rate is 1/4 - 1/12 = 1/6 tank per hour."
+      },
+      {
+        "id": "Q-pnc",
+        "topic": "Permutations and combinations",
+        "category": "quant",
+        "prompt": "How many ordered arrangements of 2 distinct letters can be made from A, B, C?",
+        "answer": "6",
+        "explanation": "There are 3 choices then 2 choices."
+      },
+      {
+        "id": "Q-prob",
+        "topic": "Probability",
+        "category": "quant",
+        "prompt": "A bag has 3 red and 2 blue balls. One is drawn uniformly. What is the probability of blue?",
+        "answer": "2/5",
+        "explanation": "Two favorable balls out of five."
+      },
+      {
+        "id": "Q-profit",
+        "topic": "Profit and loss",
+        "category": "quant",
+        "prompt": "An item costs 400 and sells for 460. Find the profit percentage.",
+        "answer": "15%",
+        "explanation": "Profit is 60; 60/400 × 100 = 15%."
+      },
+      {
+        "id": "Q-prog",
+        "topic": "Progressions",
+        "category": "quant",
+        "prompt": "For the arithmetic progression 4, 7, 10, ... find the 10th term.",
+        "answer": "31",
+        "explanation": "First term 4 plus 9 increments of 3."
+      },
+      {
+        "id": "Q-ratio",
+        "topic": "Ratio and proportion",
+        "category": "quant",
+        "prompt": "Divide 84 in the ratio 3:4.",
+        "answer": "36 and 48",
+        "explanation": "Seven equal parts; each part is 12."
+      },
+      {
+        "id": "Q-si",
+        "topic": "Simple interest",
+        "category": "quant",
+        "prompt": "Find simple interest on 2,000 at 5% per year for 3 years.",
+        "answer": "300",
+        "explanation": "P × R × T / 100 = 2,000 × 5 × 3 / 100."
+      },
+      {
+        "id": "Q-simpl",
+        "topic": "Simplification",
+        "category": "quant",
+        "prompt": "Evaluate 18 - 3 × (4 + 2) + 8.",
+        "answer": "8",
+        "explanation": "Parentheses first, then multiplication: 18 - 18 + 8."
+      },
+      {
+        "id": "Q-speed",
+        "topic": "Speed, time and distance",
+        "category": "quant",
+        "prompt": "A car travels 180 km in 3 hours at constant speed. Find its speed.",
+        "answer": "60 km/h",
+        "explanation": "Distance divided by time."
+      },
+      {
+        "id": "Q-stats",
+        "topic": "Statistics",
+        "category": "quant",
+        "prompt": "Find the median of 9, 2, 5, 7, 12.",
+        "answer": "7",
+        "explanation": "Sort to 2, 5, 7, 9, 12 and take the middle value."
+      },
+      {
+        "id": "Q-table",
+        "topic": "DI: tables",
+        "category": "quant",
+        "prompt": "A table shows Monday 24, Tuesday 30, Wednesday 36 orders. Find the three-day average.",
+        "answer": "30",
+        "explanation": "90 orders divided by 3 days."
+      },
+      {
+        "id": "Q-trains",
+        "topic": "Trains",
+        "category": "quant",
+        "prompt": "A 120 m train crosses a pole in 6 seconds. Find its speed in m/s.",
+        "answer": "20 m/s",
+        "explanation": "It travels its own length in 6 seconds."
+      },
+      {
+        "id": "Q-trig",
+        "topic": "Trigonometry and heights",
+        "category": "quant",
+        "prompt": "In a right triangle, opposite = 3 and hypotenuse = 5. Find sin θ.",
+        "answer": "3/5",
+        "explanation": "Sine is opposite divided by hypotenuse."
+      },
+      {
+        "id": "Q-work",
+        "topic": "Time and work",
+        "category": "quant",
+        "prompt": "A finishes a job in 6 days and B in 3 days. How long together?",
+        "answer": "2 days",
+        "explanation": "Their daily rates sum to 1/6 + 1/3 = 1/2."
+      }
+    ]
+  },
+  {
+    "setId": "reasoning-checks",
+    "title": "Reasoning Topic Checks (R-*)",
+    "category": "reasoning",
+    "source": "TCS Prep 45-Day Plan",
+    "items": [
+      {
+        "id": "R-analog",
+        "topic": "Analogy",
+        "category": "reasoning",
+        "prompt": "Bird : nest :: bee : ?",
+        "answer": "Hive",
+        "explanation": "The relationship is animal and its usual home."
+      },
+      {
+        "id": "R-assume",
+        "topic": "Assumptions and conclusions",
+        "category": "reasoning",
+        "prompt": "A notice says an ID is required to enter. Does having an ID alone guarantee entry?",
+        "answer": "No",
+        "explanation": "A required condition need not be sufficient."
+      },
+      {
+        "id": "R-blood",
+        "topic": "Blood relations",
+        "category": "reasoning",
+        "prompt": "Asha is Ravi's mother. Ravi and Neha are full siblings. How is Asha related to Neha?",
+        "answer": "Mother",
+        "explanation": "Ravi and Neha are siblings, so Asha is also Neha's mother in this family puzzle."
+      },
+      {
+        "id": "R-cal",
+        "topic": "Calendar",
+        "category": "reasoning",
+        "prompt": "If today is Monday, what day is 10 days later?",
+        "answer": "Thursday",
+        "explanation": "Ten days is one week plus three days."
+      },
+      {
+        "id": "R-clock",
+        "topic": "Clocks",
+        "category": "reasoning",
+        "prompt": "What is the smaller angle between the hands at exactly 3:00?",
+        "answer": "90°",
+        "explanation": "The minute hand points at 12 and the hour hand at 3."
+      },
+      {
+        "id": "R-cube",
+        "topic": "Cubes and cuboids",
+        "category": "reasoning",
+        "prompt": "A painted cube is cut into 27 equal small cubes. How many have exactly three painted faces?",
+        "answer": "8",
+        "explanation": "Only the eight corner cubes have three exposed faces."
+      },
+      {
+        "id": "R-dayp",
+        "topic": "Days and months puzzles",
+        "category": "reasoning",
+        "prompt": "A meeting is three days after Tuesday. Which day is it?",
+        "answer": "Friday",
+        "explanation": "Wednesday, Thursday, Friday."
+      },
+      {
+        "id": "R-dice",
+        "topic": "Dice",
+        "category": "reasoning",
+        "prompt": "On a standard die opposite faces sum to 7. Which face is opposite 2?",
+        "answer": "5",
+        "explanation": "7 - 2 = 5."
+      },
+      {
+        "id": "R-dir",
+        "topic": "Direction sense",
+        "category": "reasoning",
+        "prompt": "Riya walks 3 km north then 4 km east. How far is she from the start in a straight line?",
+        "answer": "5 km",
+        "explanation": "Use the 3-4-5 right triangle."
+      },
+      {
+        "id": "R-order",
+        "topic": "Ordering puzzles",
+        "category": "reasoning",
+        "prompt": "M is ahead of N; P is ahead of M. Who is first?",
+        "answer": "P",
+        "explanation": "The order is P, M, N."
+      },
+      {
+        "id": "R-puz",
+        "topic": "Puzzles",
+        "category": "reasoning",
+        "prompt": "A finished before B, and B before C. Who finished in the middle?",
+        "answer": "B",
+        "explanation": "The only order is A, B, C."
+      },
+      {
+        "id": "R-ralpha",
+        "topic": "Alphanumeric series",
+        "category": "reasoning",
+        "prompt": "Find the next pair: A1, C3, E5, __.",
+        "answer": "G7",
+        "explanation": "Letters and numbers both advance by 2."
+      },
+      {
+        "id": "R-rank",
+        "topic": "Ordering and ranking",
+        "category": "reasoning",
+        "prompt": "Meera is 8th from the front in a line of 21. What is her position from the back?",
+        "answer": "14th",
+        "explanation": "21 - 8 + 1 = 14."
+      },
+      {
+        "id": "R-rcode",
+        "topic": "Coding and decoding",
+        "category": "reasoning",
+        "prompt": "If each letter is replaced by the next letter, how is DOG coded?",
+        "answer": "EPH",
+        "explanation": "D→E, O→P, G→H."
+      },
+      {
+        "id": "R-rlet",
+        "topic": "Letter series",
+        "category": "reasoning",
+        "prompt": "Find the next letter: A, D, G, J, __.",
+        "answer": "M",
+        "explanation": "Move forward three alphabet positions."
+      },
+      {
+        "id": "R-rnum",
+        "topic": "Number series",
+        "category": "reasoning",
+        "prompt": "Find the next term: 4, 7, 10, 13, __.",
+        "answer": "16",
+        "explanation": "Add 3 each time."
+      },
+      {
+        "id": "R-seatc",
+        "topic": "Circular seating",
+        "category": "reasoning",
+        "prompt": "Four people sit equally spaced in a circle. A is opposite C; B is clockwise from A. Who is opposite B?",
+        "answer": "D",
+        "explanation": "B and D occupy the remaining opposite seats."
+      },
+      {
+        "id": "R-seatl",
+        "topic": "Linear seating",
+        "category": "reasoning",
+        "prompt": "A, B and C sit in a row facing forward. A is left of B and B is left of C. Who is on the right?",
+        "answer": "C",
+        "explanation": "The order is A, B, C."
+      },
+      {
+        "id": "R-stackp",
+        "topic": "Stack puzzles",
+        "category": "reasoning",
+        "prompt": "A stack receives A, then B, then C. One item is removed. Which item?",
+        "answer": "C",
+        "explanation": "Last in, first out."
+      },
+      {
+        "id": "R-suff",
+        "topic": "Data sufficiency",
+        "category": "reasoning",
+        "prompt": "Find integer n. Statement I: n > 5. Statement II: n < 7. Which statement(s) are sufficient?",
+        "answer": "Both together, neither alone",
+        "explanation": "Only integer 6 satisfies both."
+      },
+      {
+        "id": "R-syl",
+        "topic": "Syllogism",
+        "category": "reasoning",
+        "prompt": "All roses are flowers. All flowers are plants. Must all roses be plants?",
+        "answer": "Yes",
+        "explanation": "Set inclusion is transitive."
+      },
+      {
+        "id": "R-venn",
+        "topic": "Venn diagrams",
+        "category": "reasoning",
+        "prompt": "Of 20 people, 12 like tea, 10 like coffee, and 4 like both. How many like at least one?",
+        "answer": "18",
+        "explanation": "Add 12 + 10 and subtract the overlap of 4."
+      }
+    ]
+  },
+  {
+    "setId": "verbal-checks",
+    "title": "Verbal Topic Checks (V-*)",
+    "category": "verbal",
+    "source": "TCS Prep 45-Day Plan",
+    "items": [
+      {
+        "id": "V-active",
+        "topic": "Active and passive voice",
+        "category": "verbal",
+        "prompt": "Change to passive: The chef cooked the meal.",
+        "answer": "The meal was cooked by the chef.",
+        "explanation": "The object becomes the subject; use was + past participle."
+      },
+      {
+        "id": "V-ant",
+        "topic": "Antonyms",
+        "category": "verbal",
+        "prompt": "Choose the opposite of scarce: abundant, rare, or limited.",
+        "answer": "abundant",
+        "explanation": "Scarce means in short supply."
+      },
+      {
+        "id": "V-article",
+        "topic": "Articles",
+        "category": "verbal",
+        "prompt": "Choose: It took a / an hour.",
+        "answer": "an",
+        "explanation": "Hour begins with a vowel sound."
+      },
+      {
+        "id": "V-cloze",
+        "topic": "Cloze passage",
+        "category": "verbal",
+        "prompt": "Choose: The road was flooded, so / unless we took another route.",
+        "answer": "so",
+        "explanation": "So connects the cause to its result."
+      },
+      {
+        "id": "V-conj",
+        "topic": "Conjunctions",
+        "category": "verbal",
+        "prompt": "Choose: I stayed home because / although I had a fever.",
+        "answer": "because",
+        "explanation": "Because introduces the reason."
+      },
+      {
+        "id": "V-correct",
+        "topic": "Sentence correction",
+        "category": "verbal",
+        "prompt": "Remove the unnecessary word: This route is more easier.",
+        "answer": "This route is easier.",
+        "explanation": "The comparative easier already expresses the comparison."
+      },
+      {
+        "id": "V-direct",
+        "topic": "Direct and indirect speech",
+        "category": "verbal",
+        "prompt": "Report the statement the next day: Maya said, “I am tired.”",
+        "answer": "Maya said that she was tired.",
+        "explanation": "Change the first-person pronoun and backshift the tense in this context."
+      },
+      {
+        "id": "V-err",
+        "topic": "Spotting errors",
+        "category": "verbal",
+        "prompt": "Correct the verb: Neither of the keys are missing.",
+        "answer": "Neither of the keys is missing.",
+        "explanation": "Neither is singular in this construction."
+      },
+      {
+        "id": "V-fill",
+        "topic": "Fill in the blanks",
+        "category": "verbal",
+        "prompt": "Choose: She has lived here since / for 2020.",
+        "answer": "since",
+        "explanation": "Since introduces a starting point."
+      },
+      {
+        "id": "V-idiom",
+        "topic": "Idioms and phrases",
+        "category": "verbal",
+        "prompt": "What does “under the weather” usually mean?",
+        "answer": "Feeling unwell",
+        "explanation": "It is an idiom, not a literal weather report."
+      },
+      {
+        "id": "V-one",
+        "topic": "One-word substitution",
+        "category": "verbal",
+        "prompt": "Give one word for a person who compiles dictionaries.",
+        "answer": "Lexicographer",
+        "explanation": "A lexicographer compiles or edits dictionaries."
+      },
+      {
+        "id": "V-prep",
+        "topic": "Prepositions",
+        "category": "verbal",
+        "prompt": "Choose: Success depends on / at practice.",
+        "answer": "on",
+        "explanation": "The usual construction is depends on."
+      },
+      {
+        "id": "V-pronoun",
+        "topic": "Pronouns",
+        "category": "verbal",
+        "prompt": "Choose: This is between you and I / me.",
+        "answer": "me",
+        "explanation": "Use the object form after the preposition between."
+      },
+      {
+        "id": "V-read",
+        "topic": "Reading comprehension",
+        "category": "verbal",
+        "prompt": "Passage: The library extended its hours on exam weekends because more students visited then. Why were hours extended?",
+        "answer": "More students visited on exam weekends.",
+        "explanation": "The reason is explicitly stated in the passage."
+      },
+      {
+        "id": "V-sentorder",
+        "topic": "Sentence ordering",
+        "category": "verbal",
+        "prompt": "Order these: A: The next day Lina watered it. B: Lina planted a seed. C: A week later it sprouted.",
+        "answer": "B, A, C",
+        "explanation": "The seed must be planted before it is watered or sprouts."
+      },
+      {
+        "id": "V-sva",
+        "topic": "Subject–verb agreement",
+        "category": "verbal",
+        "prompt": "Choose: The list of names is / are on the desk.",
+        "answer": "is",
+        "explanation": "The subject is the singular noun list."
+      },
+      {
+        "id": "V-syn",
+        "topic": "Synonyms",
+        "category": "verbal",
+        "prompt": "Choose the closest meaning of rapid: slow, fast, or weak.",
+        "answer": "fast",
+        "explanation": "Rapid means happening quickly."
+      },
+      {
+        "id": "V-tense",
+        "topic": "Tenses",
+        "category": "verbal",
+        "prompt": "Choose: Yesterday she go / went to the library.",
+        "answer": "went",
+        "explanation": "Yesterday calls for the past tense."
+      },
+      {
+        "id": "V-word",
+        "topic": "Word order",
+        "category": "verbal",
+        "prompt": "Arrange: always / she / early / arrives.",
+        "answer": "She always arrives early.",
+        "explanation": "The usual order is subject, frequency adverb, verb, complement."
+      }
+    ]
+  },
+  {
+    "setId": "edge-checks",
+    "title": "Extra & Edge Practice Checks (E-*)",
+    "category": "edge",
+    "source": "TCS Prep 45-Day Plan",
+    "items": [
+      {
+        "id": "E-01-frac",
+        "topic": "frac",
+        "category": "edge",
+        "prompt": "Simplify 15/25 and find 1/3 + 1/6.",
+        "answer": "3/5; 1/2",
+        "explanation": "Divide by 5; use denominator 6."
+      },
+      {
+        "id": "E-01-dec",
+        "topic": "dec",
+        "category": "edge",
+        "prompt": "Write 0.075 as a fraction in lowest terms.",
+        "answer": "3/40",
+        "explanation": "75/1000 reduces by 25."
+      },
+      {
+        "id": "E-02-fracops",
+        "topic": "fracops",
+        "category": "edge",
+        "prompt": "Calculate 5/6 − 1/4 and 2/5 ÷ 3/10.",
+        "answer": "7/12; 4/3",
+        "explanation": "Use twelfths; multiply by the reciprocal."
+      },
+      {
+        "id": "E-02-decops",
+        "topic": "decops",
+        "category": "edge",
+        "prompt": "Calculate 4.08 + 0.7 and 0.6 × 0.25.",
+        "answer": "4.78; 0.15",
+        "explanation": "Align decimal points; multiply then place three decimal digits."
+      },
+      {
+        "id": "E-09-rank",
+        "topic": "rank",
+        "category": "edge",
+        "prompt": "In a line of 32 people, Dev is 11th from the front. What is his rank from the back?",
+        "answer": "22nd",
+        "explanation": "32−11+1=22."
+      },
+      {
+        "id": "E-12-direct",
+        "topic": "direct",
+        "category": "edge",
+        "prompt": "Report the next day: Ravi said, “I will come tomorrow.”",
+        "answer": "Ravi said that he would come the next day.",
+        "explanation": "Change the pronoun and future/time expression as appropriate."
+      },
+      {
+        "id": "E-13-active",
+        "topic": "active",
+        "category": "edge",
+        "prompt": "Change to passive: The team finished the report.",
+        "answer": "The report was finished by the team.",
+        "explanation": "Use was + past participle for singular report."
+      },
+      {
+        "id": "E-14-read",
+        "topic": "read",
+        "category": "edge",
+        "prompt": "Mira postponed the picnic because heavy rain was forecast. What caused the postponement?",
+        "answer": "Heavy rain was forecast.",
+        "explanation": "The reason is explicitly stated."
+      },
+      {
+        "id": "E-21-read",
+        "topic": "read",
+        "category": "edge",
+        "prompt": "Mira postponed the picnic because heavy rain was forecast. What caused the postponement?",
+        "answer": "Heavy rain was forecast.",
+        "explanation": "The reason is explicitly stated."
+      },
+      {
+        "id": "E-22-table",
+        "topic": "table",
+        "category": "edge",
+        "prompt": "Sales table (units): Mon 18, Tue 24, Wed 30. Find the mean and Tuesday-to-Wednesday increase in units.",
+        "answer": "24; 6",
+        "explanation": "Add 18+24+30 and divide by 3; subtract 24 from 30."
+      },
+      {
+        "id": "E-23-bar",
+        "topic": "bar",
+        "category": "edge",
+        "prompt": "Bar chart (units): A 35, B 50, C 40. How much higher is B than A, and what fraction of total is C?",
+        "answer": "15; 8/25",
+        "explanation": "50−35=15; total=125, so 40/125=8/25."
+      },
+      {
+        "id": "E-23-line",
+        "topic": "line",
+        "category": "edge",
+        "prompt": "A line chart shows 80, 100, 90 visitors on three successive days. What is the percentage increase from day 1 to day 2?",
+        "answer": "25%",
+        "explanation": "(100−80)/80 × 100 = 25%."
+      },
+      {
+        "id": "E-25-pie",
+        "topic": "pie",
+        "category": "edge",
+        "prompt": "A pie chart represents 360 people. A sector is 72°. How many people does it represent?",
+        "answer": "72",
+        "explanation": "72/360 × 360 = 72."
+      },
+      {
+        "id": "E-25-mixed",
+        "topic": "mixed",
+        "category": "edge",
+        "prompt": "A table shows 160 orders; a pie chart says 35% are online. How many are online?",
+        "answer": "56",
+        "explanation": "160 × 35/100 = 56."
+      },
+      {
+        "id": "E-28-rank",
+        "topic": "rank",
+        "category": "edge",
+        "prompt": "In a line of 32 people, Dev is 11th from the front. What is his rank from the back?",
+        "answer": "22nd",
+        "explanation": "32−11+1=22."
+      },
+      {
+        "id": "E-28-read",
+        "topic": "read",
+        "category": "edge",
+        "prompt": "Mira postponed the picnic because heavy rain was forecast. What caused the postponement?",
+        "answer": "Heavy rain was forecast.",
+        "explanation": "The reason is explicitly stated."
+      },
+      {
+        "id": "E-32-table",
+        "topic": "table",
+        "category": "edge",
+        "prompt": "Sales table (units): Mon 18, Tue 24, Wed 30. Find the mean and Tuesday-to-Wednesday increase in units.",
+        "answer": "24; 6",
+        "explanation": "Add 18+24+30 and divide by 3; subtract 24 from 30."
+      },
+      {
+        "id": "E-32-mixed",
+        "topic": "mixed",
+        "category": "edge",
+        "prompt": "A table shows 160 orders; a pie chart says 35% are online. How many are online?",
+        "answer": "56",
+        "explanation": "160 × 35/100 = 56."
+      },
+      {
+        "id": "E-32-read",
+        "topic": "read",
+        "category": "edge",
+        "prompt": "Mira postponed the picnic because heavy rain was forecast. What caused the postponement?",
+        "answer": "Heavy rain was forecast.",
+        "explanation": "The reason is explicitly stated."
+      },
+      {
+        "id": "E-34-direct",
+        "topic": "direct",
+        "category": "edge",
+        "prompt": "Report the next day: Ravi said, “I will come tomorrow.”",
+        "answer": "Ravi said that he would come the next day.",
+        "explanation": "Change the pronoun and future/time expression as appropriate."
+      },
+      {
+        "id": "E-34-active",
+        "topic": "active",
+        "category": "edge",
+        "prompt": "Change to passive: The team finished the report.",
+        "answer": "The report was finished by the team.",
+        "explanation": "Use was + past participle for singular report."
+      },
+      {
+        "id": "E-39-read",
+        "topic": "read",
+        "category": "edge",
+        "prompt": "Mira postponed the picnic because heavy rain was forecast. What caused the postponement?",
+        "answer": "Heavy rain was forecast.",
+        "explanation": "The reason is explicitly stated."
+      },
+      {
+        "id": "E-41-frac",
+        "topic": "frac",
+        "category": "edge",
+        "prompt": "Simplify 15/25 and find 1/3 + 1/6.",
+        "answer": "3/5; 1/2",
+        "explanation": "Divide by 5; use denominator 6."
+      },
+      {
+        "id": "E-42-table",
+        "topic": "table",
+        "category": "edge",
+        "prompt": "Sales table (units): Mon 18, Tue 24, Wed 30. Find the mean and Tuesday-to-Wednesday increase in units.",
+        "answer": "24; 6",
+        "explanation": "Add 18+24+30 and divide by 3; subtract 24 from 30."
+      },
+      {
+        "id": "E-42-read",
+        "topic": "read",
+        "category": "edge",
+        "prompt": "Mira postponed the picnic because heavy rain was forecast. What caused the postponement?",
+        "answer": "Heavy rain was forecast.",
+        "explanation": "The reason is explicitly stated."
+      }
+    ]
+  },
+  {
+    "setId": "weekly-papers",
+    "title": "Weekly Review Papers (W1-W6)",
+    "category": "weekly",
+    "source": "TCS Prep 45-Day Plan",
+    "items": [
+      {
+        "id": "W1-Q01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Simplify 18/24.",
+        "answer": "3/4",
+        "explanation": "Divide numerator and denominator by 6."
+      },
+      {
+        "id": "W1-Q02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Write 0.125 as a fraction.",
+        "answer": "1/8",
+        "explanation": "125/1000 reduces to 1/8."
+      },
+      {
+        "id": "W1-Q03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Evaluate 6 + 2 × (5 − 3).",
+        "answer": "10",
+        "explanation": "Do brackets, multiplication, then addition."
+      },
+      {
+        "id": "W1-R01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Next term: 3, 6, 9, 12, __.",
+        "answer": "15",
+        "explanation": "Add 3."
+      },
+      {
+        "id": "W1-R02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Next letter: B, E, H, K, __.",
+        "answer": "N",
+        "explanation": "Advance three letters."
+      },
+      {
+        "id": "W1-R03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Shift each letter forward one: MAP.",
+        "answer": "NBQ",
+        "explanation": "Move each letter one place."
+      },
+      {
+        "id": "W1-V01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Choose: The list of items is / are long.",
+        "answer": "is",
+        "explanation": "The subject list is singular."
+      },
+      {
+        "id": "W1-V02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Choose a/an: an / a useful tool.",
+        "answer": "a",
+        "explanation": "Useful starts with a consonant sound."
+      },
+      {
+        "id": "W1-V03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Correct: She walk to college every day.",
+        "answer": "She walks to college every day.",
+        "explanation": "Use third-person singular walks."
+      },
+      {
+        "id": "W2-Q01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A price increases from 400 to 460. Find the percent increase.",
+        "answer": "15%",
+        "explanation": "60/400 × 100."
+      },
+      {
+        "id": "W2-Q02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Divide 96 in the ratio 3:5.",
+        "answer": "36 and 60",
+        "explanation": "Each part is 12."
+      },
+      {
+        "id": "W2-Q03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Find the mean of 8, 10, 12, 14.",
+        "answer": "11",
+        "explanation": "44/4."
+      },
+      {
+        "id": "W2-R01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A person walks 2 km east then 2 km west. How far from start?",
+        "answer": "0 km",
+        "explanation": "The moves cancel."
+      },
+      {
+        "id": "W2-R02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "All A are B; all B are C. Must all A be C?",
+        "answer": "Yes",
+        "explanation": "Transitive inclusion."
+      },
+      {
+        "id": "W2-R03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "If today is Friday, what day is 9 days later?",
+        "answer": "Sunday",
+        "explanation": "9 mod 7 = 2."
+      },
+      {
+        "id": "W2-V01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Give a synonym for brief.",
+        "answer": "short",
+        "explanation": "Similar meaning; equivalent answers count."
+      },
+      {
+        "id": "W2-V02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Give an antonym for expand.",
+        "answer": "contract",
+        "explanation": "Opposite meaning."
+      },
+      {
+        "id": "W2-V03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Correct: This is the most fastest route.",
+        "answer": "This is the fastest route.",
+        "explanation": "Avoid double superlative."
+      },
+      {
+        "id": "W3-Q01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A does a job in 6 days, B in 3. How long together?",
+        "answer": "2 days",
+        "explanation": "1/6+1/3=1/2 per day."
+      },
+      {
+        "id": "W3-Q02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A car covers 150 km in 2.5 h. Find speed.",
+        "answer": "60 km/h",
+        "explanation": "150/2.5."
+      },
+      {
+        "id": "W3-Q03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A is 4 years older than B; their ages sum to 30. Find B.",
+        "answer": "13",
+        "explanation": "2B+4=30."
+      },
+      {
+        "id": "W3-R01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "M is N’s father; N is P’s sister. How is M related to P?",
+        "answer": "Father",
+        "explanation": "N and P are siblings."
+      },
+      {
+        "id": "W3-R02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A, B, C sit in a row. A is left of B, B left of C. Who is rightmost?",
+        "answer": "C",
+        "explanation": "The order is A, B, C."
+      },
+      {
+        "id": "W3-R03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "P is before Q, and Q before R. Who is in the middle?",
+        "answer": "Q",
+        "explanation": "The order is P, Q, R."
+      },
+      {
+        "id": "W3-V01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Report next day: Ravi said, “I am ready.”",
+        "answer": "Ravi said that he was ready.",
+        "explanation": "Backshift and change pronoun; equivalent wording counts."
+      },
+      {
+        "id": "W3-V02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Change to passive: The guard opened the gate.",
+        "answer": "The gate was opened by the guard.",
+        "explanation": "Use was + past participle."
+      },
+      {
+        "id": "W3-V03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Choose: I stayed in because / although it was raining.",
+        "answer": "because",
+        "explanation": "The clause gives a reason."
+      },
+      {
+        "id": "W4-Q01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Solve 4x − 3 = 17.",
+        "answer": "x = 5",
+        "explanation": "Add 3 then divide by 4."
+      },
+      {
+        "id": "W4-Q02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A bag has 2 red and 3 blue balls. Probability of red?",
+        "answer": "2/5",
+        "explanation": "2 favorable of 5."
+      },
+      {
+        "id": "W4-Q03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Two triangle angles are 55° and 65°. Find the third.",
+        "answer": "60°",
+        "explanation": "180−55−65."
+      },
+      {
+        "id": "W4-R01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A is opposite C in a four-person circle; B is clockwise from A. Who is opposite B?",
+        "answer": "D",
+        "explanation": "The remaining seat is opposite B."
+      },
+      {
+        "id": "W4-R02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Book : read :: song : __.",
+        "answer": "listen to",
+        "explanation": "Match the object and action; equivalent wording counts."
+      },
+      {
+        "id": "W4-R03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "To find integer x: I x>8; II x<10. Are the statements sufficient together?",
+        "answer": "Yes; neither alone.",
+        "explanation": "The only integer is 9."
+      },
+      {
+        "id": "W4-V01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A shop closed early because the power failed. Why did it close?",
+        "answer": "The power failed.",
+        "explanation": "The reason is stated."
+      },
+      {
+        "id": "W4-V02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Choose: She has worked here since / for 2021.",
+        "answer": "since",
+        "explanation": "Since marks a starting point."
+      },
+      {
+        "id": "W4-V03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Arrange: always / the / checks / engineer / data.",
+        "answer": "The engineer always checks data.",
+        "explanation": "Subject before adverb and verb."
+      },
+      {
+        "id": "W5-Q01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A table lists 20, 30, 40 units. Find the mean.",
+        "answer": "30",
+        "explanation": "90/3."
+      },
+      {
+        "id": "W5-Q02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A pie chart of 200 people has a 72° slice. How many?",
+        "answer": "40",
+        "explanation": "72/360 × 200."
+      },
+      {
+        "id": "W5-Q03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Solve 2x+7=19.",
+        "answer": "x = 6",
+        "explanation": "Subtract 7 and divide by 2."
+      },
+      {
+        "id": "W5-R01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "All pens are tools; no tools are plants. Can any pen be a plant?",
+        "answer": "No",
+        "explanation": "The sets cannot overlap."
+      },
+      {
+        "id": "W5-R02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "In a line of 18, Sam is 6th from front. Rank from back?",
+        "answer": "13th",
+        "explanation": "18−6+1."
+      },
+      {
+        "id": "W5-R03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "At 2:00, what is the smaller angle between clock hands?",
+        "answer": "60°",
+        "explanation": "Two hour marks × 30°."
+      },
+      {
+        "id": "W5-V01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Choose: Neither of the answers is / are correct.",
+        "answer": "is",
+        "explanation": "Use singular neither in this construction."
+      },
+      {
+        "id": "W5-V02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Choose: They left early because / unless the road was closed.",
+        "answer": "because",
+        "explanation": "The closure is the reason."
+      },
+      {
+        "id": "W5-V03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Correct: He has went home.",
+        "answer": "He has gone home.",
+        "explanation": "Use the past participle after has."
+      },
+      {
+        "id": "W6-Q01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A price rises 20% then falls 20%. Net change?",
+        "answer": "4% decrease",
+        "explanation": "1.2×0.8=0.96."
+      },
+      {
+        "id": "W6-Q02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Find simple interest on 1200 at 5% for 2 years.",
+        "answer": "120",
+        "explanation": "1200×5×2/100."
+      },
+      {
+        "id": "W6-Q03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "A bag has 4 green and 6 yellow balls. Probability of yellow?",
+        "answer": "3/5",
+        "explanation": "6/10 reduces to 3/5."
+      },
+      {
+        "id": "W6-R01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Shift each letter forward two: RED.",
+        "answer": "TGF",
+        "explanation": "Shift R→T, E→G, D→F."
+      },
+      {
+        "id": "W6-R02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "At exactly 4:00, find the smaller angle.",
+        "answer": "120°",
+        "explanation": "4×30°."
+      },
+      {
+        "id": "W6-R03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "An ID is required for entry. Does possession guarantee entry?",
+        "answer": "No",
+        "explanation": "A necessary condition need not be sufficient."
+      },
+      {
+        "id": "W6-V01",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Give a synonym for rapid.",
+        "answer": "fast",
+        "explanation": "Equivalent synonyms count."
+      },
+      {
+        "id": "W6-V02",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "Give an antonym for scarce.",
+        "answer": "abundant",
+        "explanation": "Opposite meaning."
+      },
+      {
+        "id": "W6-V03",
+        "topic": "Mixed review",
+        "category": "weekly",
+        "prompt": "What does “under the weather” mean?",
+        "answer": "Feeling unwell.",
+        "explanation": "Interpret the idiom as a phrase."
+      }
+    ]
+  },
+  {
+    "setId": "mock-papers",
+    "title": "Full Mock Papers (M1-M5)",
+    "category": "mock",
+    "source": "TCS Prep 45-Day Plan",
+    "items": [
+      {
+        "id": "M1-Q01",
+        "topic": "Percentages",
+        "category": "mock",
+        "prompt": "A price rises from 1200 to 1380 rupees. What is the percentage increase?",
+        "answer": "15%",
+        "explanation": "Divide the increase by the original price and multiply by 100."
+      },
+      {
+        "id": "M1-Q02",
+        "topic": "Ratio",
+        "category": "mock",
+        "prompt": "Divide 196 in the ratio 7:7. What are the shares?",
+        "answer": "98 and 98",
+        "explanation": "Divide the total into a+b equal parts."
+      },
+      {
+        "id": "M1-Q03",
+        "topic": "Average",
+        "category": "mock",
+        "prompt": "Find the mean of 6, 8, 10, 12.",
+        "answer": "9",
+        "explanation": "Add all four values and divide by 4."
+      },
+      {
+        "id": "M1-Q04",
+        "topic": "Profit",
+        "category": "mock",
+        "prompt": "An item costs ₹1000 and sells for ₹1150. What is the profit percentage?",
+        "answer": "15%",
+        "explanation": "Profit divided by cost price, times 100."
+      },
+      {
+        "id": "M1-Q05",
+        "topic": "Simple interest",
+        "category": "mock",
+        "prompt": "Find simple interest on ₹400 at 20% per year for 2 years.",
+        "answer": "160",
+        "explanation": "Use P × R × T / 100."
+      },
+      {
+        "id": "M1-Q06",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A takes 24 days and B takes 12 days for a job. How many days together?",
+        "answer": "8",
+        "explanation": "Add daily work rates, then invert."
+      },
+      {
+        "id": "M1-Q07",
+        "topic": "HCF and LCM",
+        "category": "mock",
+        "prompt": "Find HCF and LCM of 48 and 72.",
+        "answer": "24 and 144",
+        "explanation": "Use the common factors and LCM = product / HCF."
+      },
+      {
+        "id": "M1-Q08",
+        "topic": "Speed",
+        "category": "mock",
+        "prompt": "A car travels 96 km in 3 hours. Find its average speed.",
+        "answer": "32 km/h",
+        "explanation": "Divide distance by time."
+      },
+      {
+        "id": "M1-Q09",
+        "topic": "Algebra",
+        "category": "mock",
+        "prompt": "Solve 3x + 3 = 30.",
+        "answer": "x = 9",
+        "explanation": "Subtract the constant and divide by the coefficient."
+      },
+      {
+        "id": "M1-Q10",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 4 red and 4 blue balls. One is drawn uniformly. Find P(red).",
+        "answer": "1/2",
+        "explanation": "Favorable outcomes divided by all equally likely outcomes."
+      },
+      {
+        "id": "M1-Q11",
+        "topic": "Mensuration",
+        "category": "mock",
+        "prompt": "Find the area of a rectangle 7 cm by 5 cm.",
+        "answer": "35 cm²",
+        "explanation": "Multiply length by width."
+      },
+      {
+        "id": "M1-Q12",
+        "topic": "Progression",
+        "category": "mock",
+        "prompt": "An arithmetic progression starts at 7 and has common difference 8. Find its 8th term.",
+        "answer": "63",
+        "explanation": "Use first term + 7 × common difference."
+      },
+      {
+        "id": "M1-V01",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose is or are: The box of folders ___ on the desk.",
+        "answer": "is",
+        "explanation": "The subject box is singular."
+      },
+      {
+        "id": "M1-V02",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose has or have: The students in Asha’s class ___ arrived.",
+        "answer": "have",
+        "explanation": "Students is plural."
+      },
+      {
+        "id": "M1-V03",
+        "topic": "Tense",
+        "category": "mock",
+        "prompt": "Choose went or go: Yesterday Kabir ___ to the station.",
+        "answer": "went",
+        "explanation": "Yesterday indicates a past event."
+      },
+      {
+        "id": "M1-V04",
+        "topic": "Article",
+        "category": "mock",
+        "prompt": "Choose a or an: Tara waited ___ hour.",
+        "answer": "an",
+        "explanation": "Hour begins with a vowel sound."
+      },
+      {
+        "id": "M1-V05",
+        "topic": "Preposition",
+        "category": "mock",
+        "prompt": "Choose on or at: Anya depends ___ the morning bus.",
+        "answer": "on",
+        "explanation": "The phrase is depend on."
+      },
+      {
+        "id": "M1-V06",
+        "topic": "Pronouns",
+        "category": "mock",
+        "prompt": "Choose I or me: The letter was sent to Nina and ___.",
+        "answer": "me",
+        "explanation": "Use the object form after a preposition."
+      },
+      {
+        "id": "M1-V07",
+        "topic": "Conjunction",
+        "category": "mock",
+        "prompt": "Choose because or although: Nina took an umbrella ___ it was raining.",
+        "answer": "because",
+        "explanation": "Because introduces the reason."
+      },
+      {
+        "id": "M1-V08",
+        "topic": "Synonyms",
+        "category": "mock",
+        "prompt": "Give a synonym for “honest”.",
+        "answer": "truthful",
+        "explanation": "A word with the same or similar meaning is acceptable."
+      },
+      {
+        "id": "M1-V09",
+        "topic": "Antonyms",
+        "category": "mock",
+        "prompt": "Give an antonym for “empty”.",
+        "answer": "full",
+        "explanation": "An accurate opposite in the relevant sense is acceptable."
+      },
+      {
+        "id": "M1-V10",
+        "topic": "Correction",
+        "category": "mock",
+        "prompt": "Correct: This is the most fastest train.",
+        "answer": "This is the fastest train.",
+        "explanation": "Do not double-mark the superlative."
+      },
+      {
+        "id": "M1-V11",
+        "topic": "Passive voice",
+        "category": "mock",
+        "prompt": "Change to passive: Kabir opened the gate.",
+        "answer": "The gate was opened by Kabir.",
+        "explanation": "Use was + past participle for simple past passive."
+      },
+      {
+        "id": "M1-V12",
+        "topic": "Reported speech",
+        "category": "mock",
+        "prompt": "Report the next day: Neel said, “I am tired.”",
+        "answer": "Neel said that they were tired.",
+        "explanation": "Use the appropriate pronoun and backshift; equivalent wording is acceptable."
+      },
+      {
+        "id": "M1-R01",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 5, 10, 15, 20, __.",
+        "answer": "25",
+        "explanation": "Add the same difference each time."
+      },
+      {
+        "id": "M1-R02",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 11, 22, 44, 88, __.",
+        "answer": "176",
+        "explanation": "Each term is twice the previous term."
+      },
+      {
+        "id": "M1-R03",
+        "topic": "Letter series",
+        "category": "mock",
+        "prompt": "Find the next letter: F, H, J, L, __.",
+        "answer": "N",
+        "explanation": "Advance two alphabet positions each time."
+      },
+      {
+        "id": "M1-R04",
+        "topic": "Coding and decoding",
+        "category": "mock",
+        "prompt": "Each letter is shifted forward 2 places, wrapping after Z. How is CAT coded?",
+        "answer": "ECV",
+        "explanation": "Shift each letter forward by two."
+      },
+      {
+        "id": "M1-R05",
+        "topic": "Directions",
+        "category": "mock",
+        "prompt": "A person walks 6 km north and 8 km east. How far from the start in a straight line?",
+        "answer": "10 km",
+        "explanation": "Apply the 3-4-5 right triangle."
+      },
+      {
+        "id": "M1-R06",
+        "topic": "Ranking",
+        "category": "mock",
+        "prompt": "In a line of 23 people, Tara is at position 6 from the front. What is her rank from the back?",
+        "answer": "18",
+        "explanation": "Total minus front rank plus one."
+      },
+      {
+        "id": "M1-R07",
+        "topic": "Calendar",
+        "category": "mock",
+        "prompt": "If today is Monday, what weekday is 15 days later when n = 8?",
+        "answer": "Tuesday",
+        "explanation": "Reduce the day offset modulo 7."
+      },
+      {
+        "id": "M1-R08",
+        "topic": "Syllogism",
+        "category": "mock",
+        "prompt": "All tulips are flowers. No flowers are stones. Can any tulips be stones?",
+        "answer": "No",
+        "explanation": "A subset of flowers cannot overlap the set of stones."
+      },
+      {
+        "id": "M1-R09",
+        "topic": "Clocks",
+        "category": "mock",
+        "prompt": "At exactly 2:00, what is the smaller angle between the clock hands?",
+        "answer": "60°",
+        "explanation": "Each hour mark is 30 degrees from 12."
+      },
+      {
+        "id": "M1-R10",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "Y is before R; W is after R; U is before Y. What is the order?",
+        "answer": "U, Y, R, W",
+        "explanation": "Combine the three before/after constraints."
+      },
+      {
+        "id": "M1-R11",
+        "topic": "Sets",
+        "category": "mock",
+        "prompt": "Of 25 people, 10 like tea, 12 like coffee, and 4 like both. How many like at least one?",
+        "answer": "18",
+        "explanation": "Add the two counts and subtract the overlap."
+      },
+      {
+        "id": "M1-R12",
+        "topic": "Cube",
+        "category": "mock",
+        "prompt": "A cube is painted on every face and cut into 729 equal cubes. How many small cubes have exactly three painted faces?",
+        "answer": "8",
+        "explanation": "There are eight corner cubes."
+      },
+      {
+        "id": "M1-AQ01",
+        "topic": "Weighted average",
+        "category": "mock",
+        "prompt": "A class has 6 students averaging 60 and 6 averaging 80. What is the combined mean?",
+        "answer": "70",
+        "explanation": "Weight each mean by its group size."
+      },
+      {
+        "id": "M1-AQ02",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A finishes a job in 30 days and B in 60 days. How many days together?",
+        "answer": "20",
+        "explanation": "Add the two work rates and invert the result."
+      },
+      {
+        "id": "M1-AQ03",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 6 red and 8 blue balls. Two are drawn without replacement. What is the probability both are red?",
+        "answer": "15/91",
+        "explanation": "Multiply the first-red probability by the conditional second-red probability."
+      },
+      {
+        "id": "M1-AQ04",
+        "topic": "Permutations",
+        "category": "mock",
+        "prompt": "4 distinct books are arranged in a row. Two named books must be adjacent. How many arrangements?",
+        "answer": "12",
+        "explanation": "Treat the pair as one block and count its two internal orders."
+      },
+      {
+        "id": "M1-AR01",
+        "topic": "Set reasoning",
+        "category": "mock",
+        "prompt": "Of 27 people, 15 like tea, 15 like coffee, and 5 like both. How many like at least one?",
+        "answer": "25",
+        "explanation": "Add the set sizes and subtract the overlap."
+      },
+      {
+        "id": "M1-AR02",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "E is before M; M is before Z; A is after Z. Which is second among these four?",
+        "answer": "M",
+        "explanation": "The only order is the first letter, M, Z, A; the first letter is B–F."
+      },
+      {
+        "id": "M1-AR03",
+        "topic": "Circular seating",
+        "category": "mock",
+        "prompt": "Six people sit equally spaced around a circle. B is immediately clockwise from A and D is opposite A. How many people sit between B and D clockwise?",
+        "answer": "1",
+        "explanation": "From B to D clockwise there is one intervening seat."
+      },
+      {
+        "id": "M1-AR04",
+        "topic": "Data sufficiency",
+        "category": "mock",
+        "prompt": "Find integer x. I: x > 7. II: x < 9. Is either statement alone sufficient?",
+        "answer": "Both together; neither alone",
+        "explanation": "Together the only integer is 8."
+      },
+      {
+        "id": "M2-Q01",
+        "topic": "Percentages",
+        "category": "mock",
+        "prompt": "A price rises from 500 to 650 rupees. What is the percentage increase?",
+        "answer": "30%",
+        "explanation": "Divide the increase by the original price and multiply by 100."
+      },
+      {
+        "id": "M2-Q02",
+        "topic": "Ratio",
+        "category": "mock",
+        "prompt": "Divide 81 in the ratio 3:6. What are the shares?",
+        "answer": "27 and 54",
+        "explanation": "Divide the total into a+b equal parts."
+      },
+      {
+        "id": "M2-Q03",
+        "topic": "Average",
+        "category": "mock",
+        "prompt": "Find the mean of 7, 9, 11, 13.",
+        "answer": "10",
+        "explanation": "Add all four values and divide by 4."
+      },
+      {
+        "id": "M2-Q04",
+        "topic": "Profit",
+        "category": "mock",
+        "prompt": "An item costs ₹1200 and sells for ₹1320. What is the profit percentage?",
+        "answer": "10%",
+        "explanation": "Profit divided by cost price, times 100."
+      },
+      {
+        "id": "M2-Q05",
+        "topic": "Simple interest",
+        "category": "mock",
+        "prompt": "Find simple interest on ₹1100 at 30% per year for 2 years.",
+        "answer": "660",
+        "explanation": "Use P × R × T / 100."
+      },
+      {
+        "id": "M2-Q06",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A takes 30 days and B takes 15 days for a job. How many days together?",
+        "answer": "10",
+        "explanation": "Add daily work rates, then invert."
+      },
+      {
+        "id": "M2-Q07",
+        "topic": "HCF and LCM",
+        "category": "mock",
+        "prompt": "Find HCF and LCM of 66 and 99.",
+        "answer": "33 and 198",
+        "explanation": "Use the common factors and LCM = product / HCF."
+      },
+      {
+        "id": "M2-Q08",
+        "topic": "Speed",
+        "category": "mock",
+        "prompt": "A car travels 36 km in 3 hours. Find its average speed.",
+        "answer": "12 km/h",
+        "explanation": "Divide distance by time."
+      },
+      {
+        "id": "M2-Q09",
+        "topic": "Algebra",
+        "category": "mock",
+        "prompt": "Solve 8x + 4 = 84.",
+        "answer": "x = 10",
+        "explanation": "Subtract the constant and divide by the coefficient."
+      },
+      {
+        "id": "M2-Q10",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 3 red and 6 blue balls. One is drawn uniformly. Find P(red).",
+        "answer": "1/3",
+        "explanation": "Favorable outcomes divided by all equally likely outcomes."
+      },
+      {
+        "id": "M2-Q11",
+        "topic": "Mensuration",
+        "category": "mock",
+        "prompt": "Find the area of a rectangle 7 cm by 6 cm.",
+        "answer": "42 cm²",
+        "explanation": "Multiply length by width."
+      },
+      {
+        "id": "M2-Q12",
+        "topic": "Progression",
+        "category": "mock",
+        "prompt": "An arithmetic progression starts at 4 and has common difference 6. Find its 8th term.",
+        "answer": "46",
+        "explanation": "Use first term + 7 × common difference."
+      },
+      {
+        "id": "M2-V01",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose is or are: The box of folders ___ on the desk.",
+        "answer": "is",
+        "explanation": "The subject box is singular."
+      },
+      {
+        "id": "M2-V02",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose has or have: The students in Ravi’s class ___ arrived.",
+        "answer": "have",
+        "explanation": "Students is plural."
+      },
+      {
+        "id": "M2-V03",
+        "topic": "Tense",
+        "category": "mock",
+        "prompt": "Choose went or go: Yesterday Kabir ___ to the station.",
+        "answer": "went",
+        "explanation": "Yesterday indicates a past event."
+      },
+      {
+        "id": "M2-V04",
+        "topic": "Article",
+        "category": "mock",
+        "prompt": "Choose a or an: Kabir waited ___ hour.",
+        "answer": "an",
+        "explanation": "Hour begins with a vowel sound."
+      },
+      {
+        "id": "M2-V05",
+        "topic": "Preposition",
+        "category": "mock",
+        "prompt": "Choose on or at: Dev depends ___ the morning bus.",
+        "answer": "on",
+        "explanation": "The phrase is depend on."
+      },
+      {
+        "id": "M2-V06",
+        "topic": "Pronouns",
+        "category": "mock",
+        "prompt": "Choose I or me: The letter was sent to Ravi and ___.",
+        "answer": "me",
+        "explanation": "Use the object form after a preposition."
+      },
+      {
+        "id": "M2-V07",
+        "topic": "Conjunction",
+        "category": "mock",
+        "prompt": "Choose because or although: Neel took an umbrella ___ it was raining.",
+        "answer": "because",
+        "explanation": "Because introduces the reason."
+      },
+      {
+        "id": "M2-V08",
+        "topic": "Synonyms",
+        "category": "mock",
+        "prompt": "Give a synonym for “honest”.",
+        "answer": "truthful",
+        "explanation": "A word with the same or similar meaning is acceptable."
+      },
+      {
+        "id": "M2-V09",
+        "topic": "Antonyms",
+        "category": "mock",
+        "prompt": "Give an antonym for “arrive”.",
+        "answer": "depart",
+        "explanation": "An accurate opposite in the relevant sense is acceptable."
+      },
+      {
+        "id": "M2-V10",
+        "topic": "Correction",
+        "category": "mock",
+        "prompt": "Correct: This is the most cheapest ticket.",
+        "answer": "This is the cheapest ticket.",
+        "explanation": "Do not double-mark the superlative."
+      },
+      {
+        "id": "M2-V11",
+        "topic": "Passive voice",
+        "category": "mock",
+        "prompt": "Change to passive: Tara opened the gate.",
+        "answer": "The gate was opened by Tara.",
+        "explanation": "Use was + past participle for simple past passive."
+      },
+      {
+        "id": "M2-V12",
+        "topic": "Reported speech",
+        "category": "mock",
+        "prompt": "Report the next day: Ravi said, “I am tired.”",
+        "answer": "Ravi said that they were tired.",
+        "explanation": "Use the appropriate pronoun and backshift; equivalent wording is acceptable."
+      },
+      {
+        "id": "M2-R01",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 6, 13, 20, 27, __.",
+        "answer": "34",
+        "explanation": "Add the same difference each time."
+      },
+      {
+        "id": "M2-R02",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 6, 12, 24, 48, __.",
+        "answer": "96",
+        "explanation": "Each term is twice the previous term."
+      },
+      {
+        "id": "M2-R03",
+        "topic": "Letter series",
+        "category": "mock",
+        "prompt": "Find the next letter: A, C, E, G, __.",
+        "answer": "I",
+        "explanation": "Advance two alphabet positions each time."
+      },
+      {
+        "id": "M2-R04",
+        "topic": "Coding and decoding",
+        "category": "mock",
+        "prompt": "Each letter is shifted forward 2 places, wrapping after Z. How is BOX coded?",
+        "answer": "DQZ",
+        "explanation": "Shift each letter forward by two."
+      },
+      {
+        "id": "M2-R05",
+        "topic": "Directions",
+        "category": "mock",
+        "prompt": "A person walks 9 km north and 12 km east. How far from the start in a straight line?",
+        "answer": "15 km",
+        "explanation": "Apply the 3-4-5 right triangle."
+      },
+      {
+        "id": "M2-R06",
+        "topic": "Ranking",
+        "category": "mock",
+        "prompt": "In a line of 23 people, Tara is at position 6 from the front. What is her rank from the back?",
+        "answer": "18",
+        "explanation": "Total minus front rank plus one."
+      },
+      {
+        "id": "M2-R07",
+        "topic": "Calendar",
+        "category": "mock",
+        "prompt": "If today is Monday, what weekday is 11 days later when n = 4?",
+        "answer": "Friday",
+        "explanation": "Reduce the day offset modulo 7."
+      },
+      {
+        "id": "M2-R08",
+        "topic": "Syllogism",
+        "category": "mock",
+        "prompt": "All tulips are flowers. No flowers are stones. Can any tulips be stones?",
+        "answer": "No",
+        "explanation": "A subset of flowers cannot overlap the set of stones."
+      },
+      {
+        "id": "M2-R09",
+        "topic": "Clocks",
+        "category": "mock",
+        "prompt": "At exactly 4:00, what is the smaller angle between the clock hands?",
+        "answer": "120°",
+        "explanation": "Each hour mark is 30 degrees from 12."
+      },
+      {
+        "id": "M2-R10",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "T is before R; V is after R; Q is before T. What is the order?",
+        "answer": "Q, T, R, V",
+        "explanation": "Combine the three before/after constraints."
+      },
+      {
+        "id": "M2-R11",
+        "topic": "Sets",
+        "category": "mock",
+        "prompt": "Of 28 people, 13 like tea, 12 like coffee, and 4 like both. How many like at least one?",
+        "answer": "21",
+        "explanation": "Add the two counts and subtract the overlap."
+      },
+      {
+        "id": "M2-R12",
+        "topic": "Cube",
+        "category": "mock",
+        "prompt": "A cube is painted on every face and cut into 729 equal cubes. How many small cubes have exactly three painted faces?",
+        "answer": "8",
+        "explanation": "There are eight corner cubes."
+      },
+      {
+        "id": "M2-AQ01",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A finishes a job in 30 days and B in 60 days. How many days together?",
+        "answer": "20",
+        "explanation": "Add the two work rates and invert the result."
+      },
+      {
+        "id": "M2-AQ02",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 7 red and 8 blue balls. Two are drawn without replacement. What is the probability both are red?",
+        "answer": "1/5",
+        "explanation": "Multiply the first-red probability by the conditional second-red probability."
+      },
+      {
+        "id": "M2-AQ03",
+        "topic": "Permutations",
+        "category": "mock",
+        "prompt": "7 distinct books are arranged in a row. Two named books must be adjacent. How many arrangements?",
+        "answer": "1440",
+        "explanation": "Treat the pair as one block and count its two internal orders."
+      },
+      {
+        "id": "M2-AQ04",
+        "topic": "Compound interest",
+        "category": "mock",
+        "prompt": "Find the interest on ₹1600 at 25% per year for 2 years, compounded annually.",
+        "answer": "900",
+        "explanation": "Compute the compounded amount for two years and subtract the principal."
+      },
+      {
+        "id": "M2-AR01",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "F is before M; M is before Z; A is after Z. Which is second among these four?",
+        "answer": "M",
+        "explanation": "The only order is the first letter, M, Z, A; the first letter is B–F."
+      },
+      {
+        "id": "M2-AR02",
+        "topic": "Circular seating",
+        "category": "mock",
+        "prompt": "Six people sit equally spaced around a circle. B is immediately clockwise from A and D is opposite A. How many people sit between B and D clockwise?",
+        "answer": "1",
+        "explanation": "From B to D clockwise there is one intervening seat."
+      },
+      {
+        "id": "M2-AR03",
+        "topic": "Data sufficiency",
+        "category": "mock",
+        "prompt": "Find integer x. I: x > 3. II: x < 5. Is either statement alone sufficient?",
+        "answer": "Both together; neither alone",
+        "explanation": "Together the only integer is 4."
+      },
+      {
+        "id": "M2-AR04",
+        "topic": "Set reasoning",
+        "category": "mock",
+        "prompt": "Of 27 people, 15 like tea, 15 like coffee, and 5 like both. How many like at least one?",
+        "answer": "25",
+        "explanation": "Add the set sizes and subtract the overlap."
+      },
+      {
+        "id": "M3-Q01",
+        "topic": "Percentages",
+        "category": "mock",
+        "prompt": "A price rises from 1000 to 1150 rupees. What is the percentage increase?",
+        "answer": "15%",
+        "explanation": "Divide the increase by the original price and multiply by 100."
+      },
+      {
+        "id": "M3-Q02",
+        "topic": "Ratio",
+        "category": "mock",
+        "prompt": "Divide 169 in the ratio 7:6. What are the shares?",
+        "answer": "91 and 78",
+        "explanation": "Divide the total into a+b equal parts."
+      },
+      {
+        "id": "M3-Q03",
+        "topic": "Average",
+        "category": "mock",
+        "prompt": "Find the mean of 10, 12, 14, 16.",
+        "answer": "13",
+        "explanation": "Add all four values and divide by 4."
+      },
+      {
+        "id": "M3-Q04",
+        "topic": "Profit",
+        "category": "mock",
+        "prompt": "An item costs ₹400 and sells for ₹500. What is the profit percentage?",
+        "answer": "25%",
+        "explanation": "Profit divided by cost price, times 100."
+      },
+      {
+        "id": "M3-Q05",
+        "topic": "Simple interest",
+        "category": "mock",
+        "prompt": "Find simple interest on ₹600 at 30% per year for 2 years.",
+        "answer": "360",
+        "explanation": "Use P × R × T / 100."
+      },
+      {
+        "id": "M3-Q06",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A takes 18 days and B takes 9 days for a job. How many days together?",
+        "answer": "6",
+        "explanation": "Add daily work rates, then invert."
+      },
+      {
+        "id": "M3-Q07",
+        "topic": "HCF and LCM",
+        "category": "mock",
+        "prompt": "Find HCF and LCM of 30 and 45.",
+        "answer": "15 and 90",
+        "explanation": "Use the common factors and LCM = product / HCF."
+      },
+      {
+        "id": "M3-Q08",
+        "topic": "Speed",
+        "category": "mock",
+        "prompt": "A car travels 60 km in 3 hours. Find its average speed.",
+        "answer": "20 km/h",
+        "explanation": "Divide distance by time."
+      },
+      {
+        "id": "M3-Q09",
+        "topic": "Algebra",
+        "category": "mock",
+        "prompt": "Solve 3x + 9 = 45.",
+        "answer": "x = 12",
+        "explanation": "Subtract the constant and divide by the coefficient."
+      },
+      {
+        "id": "M3-Q10",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 3 red and 3 blue balls. One is drawn uniformly. Find P(red).",
+        "answer": "1/2",
+        "explanation": "Favorable outcomes divided by all equally likely outcomes."
+      },
+      {
+        "id": "M3-Q11",
+        "topic": "Mensuration",
+        "category": "mock",
+        "prompt": "Find the area of a rectangle 6 cm by 4 cm.",
+        "answer": "24 cm²",
+        "explanation": "Multiply length by width."
+      },
+      {
+        "id": "M3-Q12",
+        "topic": "Progression",
+        "category": "mock",
+        "prompt": "An arithmetic progression starts at 12 and has common difference 5. Find its 8th term.",
+        "answer": "47",
+        "explanation": "Use first term + 7 × common difference."
+      },
+      {
+        "id": "M3-V01",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose is or are: The box of tools ___ on the desk.",
+        "answer": "is",
+        "explanation": "The subject box is singular."
+      },
+      {
+        "id": "M3-V02",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose has or have: The students in Ravi’s class ___ arrived.",
+        "answer": "have",
+        "explanation": "Students is plural."
+      },
+      {
+        "id": "M3-V03",
+        "topic": "Tense",
+        "category": "mock",
+        "prompt": "Choose went or go: Yesterday Tara ___ to the station.",
+        "answer": "went",
+        "explanation": "Yesterday indicates a past event."
+      },
+      {
+        "id": "M3-V04",
+        "topic": "Article",
+        "category": "mock",
+        "prompt": "Choose a or an: Ravi waited ___ hour.",
+        "answer": "an",
+        "explanation": "Hour begins with a vowel sound."
+      },
+      {
+        "id": "M3-V05",
+        "topic": "Preposition",
+        "category": "mock",
+        "prompt": "Choose on or at: Lina depends ___ the morning bus.",
+        "answer": "on",
+        "explanation": "The phrase is depend on."
+      },
+      {
+        "id": "M3-V06",
+        "topic": "Pronouns",
+        "category": "mock",
+        "prompt": "Choose I or me: The letter was sent to Tara and ___.",
+        "answer": "me",
+        "explanation": "Use the object form after a preposition."
+      },
+      {
+        "id": "M3-V07",
+        "topic": "Conjunction",
+        "category": "mock",
+        "prompt": "Choose because or although: Dev took an umbrella ___ it was raining.",
+        "answer": "because",
+        "explanation": "Because introduces the reason."
+      },
+      {
+        "id": "M3-V08",
+        "topic": "Synonyms",
+        "category": "mock",
+        "prompt": "Give a synonym for “silent”.",
+        "answer": "quiet",
+        "explanation": "A word with the same or similar meaning is acceptable."
+      },
+      {
+        "id": "M3-V09",
+        "topic": "Antonyms",
+        "category": "mock",
+        "prompt": "Give an antonym for “generous”.",
+        "answer": "stingy",
+        "explanation": "An accurate opposite in the relevant sense is acceptable."
+      },
+      {
+        "id": "M3-V10",
+        "topic": "Correction",
+        "category": "mock",
+        "prompt": "Correct: This is the most oldest building.",
+        "answer": "This is the oldest building.",
+        "explanation": "Do not double-mark the superlative."
+      },
+      {
+        "id": "M3-V11",
+        "topic": "Passive voice",
+        "category": "mock",
+        "prompt": "Change to passive: Asha opened the gate.",
+        "answer": "The gate was opened by Asha.",
+        "explanation": "Use was + past participle for simple past passive."
+      },
+      {
+        "id": "M3-V12",
+        "topic": "Reported speech",
+        "category": "mock",
+        "prompt": "Report the next day: Kabir said, “I am tired.”",
+        "answer": "Kabir said that they were tired.",
+        "explanation": "Use the appropriate pronoun and backshift; equivalent wording is acceptable."
+      },
+      {
+        "id": "M3-R01",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 3, 9, 15, 21, __.",
+        "answer": "27",
+        "explanation": "Add the same difference each time."
+      },
+      {
+        "id": "M3-R02",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 10, 20, 40, 80, __.",
+        "answer": "160",
+        "explanation": "Each term is twice the previous term."
+      },
+      {
+        "id": "M3-R03",
+        "topic": "Letter series",
+        "category": "mock",
+        "prompt": "Find the next letter: A, C, E, G, __.",
+        "answer": "I",
+        "explanation": "Advance two alphabet positions each time."
+      },
+      {
+        "id": "M3-R04",
+        "topic": "Coding and decoding",
+        "category": "mock",
+        "prompt": "Each letter is shifted forward 2 places, wrapping after Z. How is RED coded?",
+        "answer": "TGF",
+        "explanation": "Shift each letter forward by two."
+      },
+      {
+        "id": "M3-R05",
+        "topic": "Directions",
+        "category": "mock",
+        "prompt": "A person walks 6 km north and 8 km east. How far from the start in a straight line?",
+        "answer": "10 km",
+        "explanation": "Apply the 3-4-5 right triangle."
+      },
+      {
+        "id": "M3-R06",
+        "topic": "Ranking",
+        "category": "mock",
+        "prompt": "In a line of 34 people, Tara is at position 17 from the front. What is her rank from the back?",
+        "answer": "18",
+        "explanation": "Total minus front rank plus one."
+      },
+      {
+        "id": "M3-R07",
+        "topic": "Calendar",
+        "category": "mock",
+        "prompt": "If today is Monday, what weekday is 12 days later when n = 5?",
+        "answer": "Saturday",
+        "explanation": "Reduce the day offset modulo 7."
+      },
+      {
+        "id": "M3-R08",
+        "topic": "Syllogism",
+        "category": "mock",
+        "prompt": "All oaks are trees. No trees are rocks. Can any oaks be rocks?",
+        "answer": "No",
+        "explanation": "A subset of trees cannot overlap the set of rocks."
+      },
+      {
+        "id": "M3-R09",
+        "topic": "Clocks",
+        "category": "mock",
+        "prompt": "At exactly 2:00, what is the smaller angle between the clock hands?",
+        "answer": "60°",
+        "explanation": "Each hour mark is 30 degrees from 12."
+      },
+      {
+        "id": "M3-R10",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "S is before X; Y is after X; Q is before S. What is the order?",
+        "answer": "Q, S, X, Y",
+        "explanation": "Combine the three before/after constraints."
+      },
+      {
+        "id": "M3-R11",
+        "topic": "Sets",
+        "category": "mock",
+        "prompt": "Of 29 people, 14 like tea, 12 like coffee, and 4 like both. How many like at least one?",
+        "answer": "22",
+        "explanation": "Add the two counts and subtract the overlap."
+      },
+      {
+        "id": "M3-R12",
+        "topic": "Cube",
+        "category": "mock",
+        "prompt": "A cube is painted on every face and cut into 3375 equal cubes. How many small cubes have exactly three painted faces?",
+        "answer": "8",
+        "explanation": "There are eight corner cubes."
+      },
+      {
+        "id": "M3-AQ01",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 11 red and 7 blue balls. Two are drawn without replacement. What is the probability both are red?",
+        "answer": "55/153",
+        "explanation": "Multiply the first-red probability by the conditional second-red probability."
+      },
+      {
+        "id": "M3-AQ02",
+        "topic": "Permutations",
+        "category": "mock",
+        "prompt": "4 distinct books are arranged in a row. Two named books must be adjacent. How many arrangements?",
+        "answer": "12",
+        "explanation": "Treat the pair as one block and count its two internal orders."
+      },
+      {
+        "id": "M3-AQ03",
+        "topic": "Compound interest",
+        "category": "mock",
+        "prompt": "Find the interest on ₹1300 at 20% per year for 2 years, compounded annually.",
+        "answer": "572",
+        "explanation": "Compute the compounded amount for two years and subtract the principal."
+      },
+      {
+        "id": "M3-AQ04",
+        "topic": "Grid paths",
+        "category": "mock",
+        "prompt": "On a grid, move only right or up. How many shortest paths go 4 steps right and 4 steps up?",
+        "answer": "70",
+        "explanation": "Choose which of the x+y steps go right."
+      },
+      {
+        "id": "M3-AR01",
+        "topic": "Circular seating",
+        "category": "mock",
+        "prompt": "Six people sit equally spaced around a circle. B is immediately clockwise from A and D is opposite A. How many people sit between B and D clockwise?",
+        "answer": "1",
+        "explanation": "From B to D clockwise there is one intervening seat."
+      },
+      {
+        "id": "M3-AR02",
+        "topic": "Data sufficiency",
+        "category": "mock",
+        "prompt": "Find integer x. I: x > 5. II: x < 7. Is either statement alone sufficient?",
+        "answer": "Both together; neither alone",
+        "explanation": "Together the only integer is 6."
+      },
+      {
+        "id": "M3-AR03",
+        "topic": "Set reasoning",
+        "category": "mock",
+        "prompt": "Of 27 people, 15 like tea, 15 like coffee, and 5 like both. How many like at least one?",
+        "answer": "25",
+        "explanation": "Add the set sizes and subtract the overlap."
+      },
+      {
+        "id": "M3-AR04",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "C is before M; M is before Z; A is after Z. Which is second among these four?",
+        "answer": "M",
+        "explanation": "The only order is the first letter, M, Z, A; the first letter is B–F."
+      },
+      {
+        "id": "M4-Q01",
+        "topic": "Percentages",
+        "category": "mock",
+        "prompt": "A price rises from 300 to 345 rupees. What is the percentage increase?",
+        "answer": "15%",
+        "explanation": "Divide the increase by the original price and multiply by 100."
+      },
+      {
+        "id": "M4-Q02",
+        "topic": "Ratio",
+        "category": "mock",
+        "prompt": "Divide 49 in the ratio 4:3. What are the shares?",
+        "answer": "28 and 21",
+        "explanation": "Divide the total into a+b equal parts."
+      },
+      {
+        "id": "M4-Q03",
+        "topic": "Average",
+        "category": "mock",
+        "prompt": "Find the mean of 5, 7, 9, 11.",
+        "answer": "8",
+        "explanation": "Add all four values and divide by 4."
+      },
+      {
+        "id": "M4-Q04",
+        "topic": "Profit",
+        "category": "mock",
+        "prompt": "An item costs ₹500 and sells for ₹550. What is the profit percentage?",
+        "answer": "10%",
+        "explanation": "Profit divided by cost price, times 100."
+      },
+      {
+        "id": "M4-Q05",
+        "topic": "Simple interest",
+        "category": "mock",
+        "prompt": "Find simple interest on ₹800 at 20% per year for 2 years.",
+        "answer": "320",
+        "explanation": "Use P × R × T / 100."
+      },
+      {
+        "id": "M4-Q06",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A takes 36 days and B takes 18 days for a job. How many days together?",
+        "answer": "12",
+        "explanation": "Add daily work rates, then invert."
+      },
+      {
+        "id": "M4-Q07",
+        "topic": "HCF and LCM",
+        "category": "mock",
+        "prompt": "Find HCF and LCM of 48 and 72.",
+        "answer": "24 and 144",
+        "explanation": "Use the common factors and LCM = product / HCF."
+      },
+      {
+        "id": "M4-Q08",
+        "topic": "Speed",
+        "category": "mock",
+        "prompt": "A car travels 84 km in 3 hours. Find its average speed.",
+        "answer": "28 km/h",
+        "explanation": "Divide distance by time."
+      },
+      {
+        "id": "M4-Q09",
+        "topic": "Algebra",
+        "category": "mock",
+        "prompt": "Solve 3x + 5 = 35.",
+        "answer": "x = 10",
+        "explanation": "Subtract the constant and divide by the coefficient."
+      },
+      {
+        "id": "M4-Q10",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 2 red and 3 blue balls. One is drawn uniformly. Find P(red).",
+        "answer": "2/5",
+        "explanation": "Favorable outcomes divided by all equally likely outcomes."
+      },
+      {
+        "id": "M4-Q11",
+        "topic": "Mensuration",
+        "category": "mock",
+        "prompt": "Find the area of a rectangle 8 cm by 9 cm.",
+        "answer": "72 cm²",
+        "explanation": "Multiply length by width."
+      },
+      {
+        "id": "M4-Q12",
+        "topic": "Progression",
+        "category": "mock",
+        "prompt": "An arithmetic progression starts at 4 and has common difference 4. Find its 8th term.",
+        "answer": "32",
+        "explanation": "Use first term + 7 × common difference."
+      },
+      {
+        "id": "M4-V01",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose is or are: The box of notes ___ on the desk.",
+        "answer": "is",
+        "explanation": "The subject box is singular."
+      },
+      {
+        "id": "M4-V02",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose has or have: The students in Asha’s class ___ arrived.",
+        "answer": "have",
+        "explanation": "Students is plural."
+      },
+      {
+        "id": "M4-V03",
+        "topic": "Tense",
+        "category": "mock",
+        "prompt": "Choose went or go: Yesterday Neel ___ to the station.",
+        "answer": "went",
+        "explanation": "Yesterday indicates a past event."
+      },
+      {
+        "id": "M4-V04",
+        "topic": "Article",
+        "category": "mock",
+        "prompt": "Choose a or an: Ravi waited ___ hour.",
+        "answer": "an",
+        "explanation": "Hour begins with a vowel sound."
+      },
+      {
+        "id": "M4-V05",
+        "topic": "Preposition",
+        "category": "mock",
+        "prompt": "Choose on or at: Mira depends ___ the morning bus.",
+        "answer": "on",
+        "explanation": "The phrase is depend on."
+      },
+      {
+        "id": "M4-V06",
+        "topic": "Pronouns",
+        "category": "mock",
+        "prompt": "Choose I or me: The letter was sent to Anya and ___.",
+        "answer": "me",
+        "explanation": "Use the object form after a preposition."
+      },
+      {
+        "id": "M4-V07",
+        "topic": "Conjunction",
+        "category": "mock",
+        "prompt": "Choose because or although: Dev took an umbrella ___ it was raining.",
+        "answer": "because",
+        "explanation": "Because introduces the reason."
+      },
+      {
+        "id": "M4-V08",
+        "topic": "Synonyms",
+        "category": "mock",
+        "prompt": "Give a synonym for “brief”.",
+        "answer": "short",
+        "explanation": "A word with the same or similar meaning is acceptable."
+      },
+      {
+        "id": "M4-V09",
+        "topic": "Antonyms",
+        "category": "mock",
+        "prompt": "Give an antonym for “deep”.",
+        "answer": "shallow",
+        "explanation": "An accurate opposite in the relevant sense is acceptable."
+      },
+      {
+        "id": "M4-V10",
+        "topic": "Correction",
+        "category": "mock",
+        "prompt": "Correct: This is the most oldest building.",
+        "answer": "This is the oldest building.",
+        "explanation": "Do not double-mark the superlative."
+      },
+      {
+        "id": "M4-V11",
+        "topic": "Passive voice",
+        "category": "mock",
+        "prompt": "Change to passive: Dev opened the gate.",
+        "answer": "The gate was opened by Dev.",
+        "explanation": "Use was + past participle for simple past passive."
+      },
+      {
+        "id": "M4-V12",
+        "topic": "Reported speech",
+        "category": "mock",
+        "prompt": "Report the next day: Neel said, “I am tired.”",
+        "answer": "Neel said that they were tired.",
+        "explanation": "Use the appropriate pronoun and backshift; equivalent wording is acceptable."
+      },
+      {
+        "id": "M4-R01",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 4, 6, 8, 10, __.",
+        "answer": "12",
+        "explanation": "Add the same difference each time."
+      },
+      {
+        "id": "M4-R02",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 5, 10, 20, 40, __.",
+        "answer": "80",
+        "explanation": "Each term is twice the previous term."
+      },
+      {
+        "id": "M4-R03",
+        "topic": "Letter series",
+        "category": "mock",
+        "prompt": "Find the next letter: D, F, H, J, __.",
+        "answer": "L",
+        "explanation": "Advance two alphabet positions each time."
+      },
+      {
+        "id": "M4-R04",
+        "topic": "Coding and decoding",
+        "category": "mock",
+        "prompt": "Each letter is shifted forward 2 places, wrapping after Z. How is CAT coded?",
+        "answer": "ECV",
+        "explanation": "Shift each letter forward by two."
+      },
+      {
+        "id": "M4-R05",
+        "topic": "Directions",
+        "category": "mock",
+        "prompt": "A person walks 6 km north and 8 km east. How far from the start in a straight line?",
+        "answer": "10 km",
+        "explanation": "Apply the 3-4-5 right triangle."
+      },
+      {
+        "id": "M4-R06",
+        "topic": "Ranking",
+        "category": "mock",
+        "prompt": "In a line of 32 people, Tara is at position 15 from the front. What is her rank from the back?",
+        "answer": "18",
+        "explanation": "Total minus front rank plus one."
+      },
+      {
+        "id": "M4-R07",
+        "topic": "Calendar",
+        "category": "mock",
+        "prompt": "If today is Monday, what weekday is 21 days later when n = 14?",
+        "answer": "Monday",
+        "explanation": "Reduce the day offset modulo 7."
+      },
+      {
+        "id": "M4-R08",
+        "topic": "Syllogism",
+        "category": "mock",
+        "prompt": "All daisies are flowers. No flowers are rocks. Can any daisies be rocks?",
+        "answer": "No",
+        "explanation": "A subset of flowers cannot overlap the set of rocks."
+      },
+      {
+        "id": "M4-R09",
+        "topic": "Clocks",
+        "category": "mock",
+        "prompt": "At exactly 11:00, what is the smaller angle between the clock hands?",
+        "answer": "30°",
+        "explanation": "Each hour mark is 30 degrees from 12."
+      },
+      {
+        "id": "M4-R10",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "V is before P; T is after P; Y is before V. What is the order?",
+        "answer": "Y, V, P, T",
+        "explanation": "Combine the three before/after constraints."
+      },
+      {
+        "id": "M4-R11",
+        "topic": "Sets",
+        "category": "mock",
+        "prompt": "Of 35 people, 20 like tea, 12 like coffee, and 4 like both. How many like at least one?",
+        "answer": "28",
+        "explanation": "Add the two counts and subtract the overlap."
+      },
+      {
+        "id": "M4-R12",
+        "topic": "Cube",
+        "category": "mock",
+        "prompt": "A cube is painted on every face and cut into 216 equal cubes. How many small cubes have exactly three painted faces?",
+        "answer": "8",
+        "explanation": "There are eight corner cubes."
+      },
+      {
+        "id": "M4-AQ01",
+        "topic": "Successive percentages",
+        "category": "mock",
+        "prompt": "A price rises 30% and then falls 35%. What is the net percentage change?",
+        "answer": "-31/2%",
+        "explanation": "Multiply the two change factors, subtract 1, then multiply by 100."
+      },
+      {
+        "id": "M4-AQ02",
+        "topic": "Weighted average",
+        "category": "mock",
+        "prompt": "A class has 16 students averaging 60 and 6 averaging 80. What is the combined mean?",
+        "answer": "720/11",
+        "explanation": "Weight each mean by its group size."
+      },
+      {
+        "id": "M4-AQ03",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A finishes a job in 42 days and B in 84 days. How many days together?",
+        "answer": "28",
+        "explanation": "Add the two work rates and invert the result."
+      },
+      {
+        "id": "M4-AQ04",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 12 red and 4 blue balls. Two are drawn without replacement. What is the probability both are red?",
+        "answer": "11/20",
+        "explanation": "Multiply the first-red probability by the conditional second-red probability."
+      },
+      {
+        "id": "M4-AR01",
+        "topic": "Data sufficiency",
+        "category": "mock",
+        "prompt": "Find integer x. I: x > 6. II: x < 8. Is either statement alone sufficient?",
+        "answer": "Both together; neither alone",
+        "explanation": "Together the only integer is 7."
+      },
+      {
+        "id": "M4-AR02",
+        "topic": "Set reasoning",
+        "category": "mock",
+        "prompt": "Of 26 people, 14 like tea, 15 like coffee, and 5 like both. How many like at least one?",
+        "answer": "24",
+        "explanation": "Add the set sizes and subtract the overlap."
+      },
+      {
+        "id": "M4-AR03",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "F is before M; M is before Z; A is after Z. Which is second among these four?",
+        "answer": "M",
+        "explanation": "The only order is the first letter, M, Z, A; the first letter is B–F."
+      },
+      {
+        "id": "M4-AR04",
+        "topic": "Circular seating",
+        "category": "mock",
+        "prompt": "Six people sit equally spaced around a circle. B is immediately clockwise from A and D is opposite A. How many people sit between B and D clockwise?",
+        "answer": "1",
+        "explanation": "From B to D clockwise there is one intervening seat."
+      },
+      {
+        "id": "M5-Q01",
+        "topic": "Percentages",
+        "category": "mock",
+        "prompt": "A price rises from 1200 to 1440 rupees. What is the percentage increase?",
+        "answer": "20%",
+        "explanation": "Divide the increase by the original price and multiply by 100."
+      },
+      {
+        "id": "M5-Q02",
+        "topic": "Ratio",
+        "category": "mock",
+        "prompt": "Divide 121 in the ratio 4:7. What are the shares?",
+        "answer": "44 and 77",
+        "explanation": "Divide the total into a+b equal parts."
+      },
+      {
+        "id": "M5-Q03",
+        "topic": "Average",
+        "category": "mock",
+        "prompt": "Find the mean of 12, 14, 16, 18.",
+        "answer": "15",
+        "explanation": "Add all four values and divide by 4."
+      },
+      {
+        "id": "M5-Q04",
+        "topic": "Profit",
+        "category": "mock",
+        "prompt": "An item costs ₹800 and sells for ₹920. What is the profit percentage?",
+        "answer": "15%",
+        "explanation": "Profit divided by cost price, times 100."
+      },
+      {
+        "id": "M5-Q05",
+        "topic": "Simple interest",
+        "category": "mock",
+        "prompt": "Find simple interest on ₹400 at 25% per year for 2 years.",
+        "answer": "200",
+        "explanation": "Use P × R × T / 100."
+      },
+      {
+        "id": "M5-Q06",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A takes 54 days and B takes 27 days for a job. How many days together?",
+        "answer": "18",
+        "explanation": "Add daily work rates, then invert."
+      },
+      {
+        "id": "M5-Q07",
+        "topic": "HCF and LCM",
+        "category": "mock",
+        "prompt": "Find HCF and LCM of 60 and 90.",
+        "answer": "30 and 180",
+        "explanation": "Use the common factors and LCM = product / HCF."
+      },
+      {
+        "id": "M5-Q08",
+        "topic": "Speed",
+        "category": "mock",
+        "prompt": "A car travels 72 km in 3 hours. Find its average speed.",
+        "answer": "24 km/h",
+        "explanation": "Divide distance by time."
+      },
+      {
+        "id": "M5-Q09",
+        "topic": "Algebra",
+        "category": "mock",
+        "prompt": "Solve 2x + 5 = 27.",
+        "answer": "x = 11",
+        "explanation": "Subtract the constant and divide by the coefficient."
+      },
+      {
+        "id": "M5-Q10",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 4 red and 9 blue balls. One is drawn uniformly. Find P(red).",
+        "answer": "4/13",
+        "explanation": "Favorable outcomes divided by all equally likely outcomes."
+      },
+      {
+        "id": "M5-Q11",
+        "topic": "Mensuration",
+        "category": "mock",
+        "prompt": "Find the area of a rectangle 6 cm by 7 cm.",
+        "answer": "42 cm²",
+        "explanation": "Multiply length by width."
+      },
+      {
+        "id": "M5-Q12",
+        "topic": "Progression",
+        "category": "mock",
+        "prompt": "An arithmetic progression starts at 12 and has common difference 8. Find its 8th term.",
+        "answer": "68",
+        "explanation": "Use first term + 7 × common difference."
+      },
+      {
+        "id": "M5-V01",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose is or are: The box of folders ___ on the desk.",
+        "answer": "is",
+        "explanation": "The subject box is singular."
+      },
+      {
+        "id": "M5-V02",
+        "topic": "Agreement",
+        "category": "mock",
+        "prompt": "Choose has or have: The students in Neel’s class ___ arrived.",
+        "answer": "have",
+        "explanation": "Students is plural."
+      },
+      {
+        "id": "M5-V03",
+        "topic": "Tense",
+        "category": "mock",
+        "prompt": "Choose went or go: Yesterday Anya ___ to the station.",
+        "answer": "went",
+        "explanation": "Yesterday indicates a past event."
+      },
+      {
+        "id": "M5-V04",
+        "topic": "Article",
+        "category": "mock",
+        "prompt": "Choose a or an: Neel waited ___ hour.",
+        "answer": "an",
+        "explanation": "Hour begins with a vowel sound."
+      },
+      {
+        "id": "M5-V05",
+        "topic": "Preposition",
+        "category": "mock",
+        "prompt": "Choose on or at: Nina depends ___ the morning bus.",
+        "answer": "on",
+        "explanation": "The phrase is depend on."
+      },
+      {
+        "id": "M5-V06",
+        "topic": "Pronouns",
+        "category": "mock",
+        "prompt": "Choose I or me: The letter was sent to Lina and ___.",
+        "answer": "me",
+        "explanation": "Use the object form after a preposition."
+      },
+      {
+        "id": "M5-V07",
+        "topic": "Conjunction",
+        "category": "mock",
+        "prompt": "Choose because or although: Asha took an umbrella ___ it was raining.",
+        "answer": "because",
+        "explanation": "Because introduces the reason."
+      },
+      {
+        "id": "M5-V08",
+        "topic": "Synonyms",
+        "category": "mock",
+        "prompt": "Give a synonym for “purchase”.",
+        "answer": "buy",
+        "explanation": "A word with the same or similar meaning is acceptable."
+      },
+      {
+        "id": "M5-V09",
+        "topic": "Antonyms",
+        "category": "mock",
+        "prompt": "Give an antonym for “early”.",
+        "answer": "late",
+        "explanation": "An accurate opposite in the relevant sense is acceptable."
+      },
+      {
+        "id": "M5-V10",
+        "topic": "Correction",
+        "category": "mock",
+        "prompt": "Correct: This is the most cheapest ticket.",
+        "answer": "This is the cheapest ticket.",
+        "explanation": "Do not double-mark the superlative."
+      },
+      {
+        "id": "M5-V11",
+        "topic": "Passive voice",
+        "category": "mock",
+        "prompt": "Change to passive: Dev opened the gate.",
+        "answer": "The gate was opened by Dev.",
+        "explanation": "Use was + past participle for simple past passive."
+      },
+      {
+        "id": "M5-V12",
+        "topic": "Reported speech",
+        "category": "mock",
+        "prompt": "Report the next day: Kabir said, “I am tired.”",
+        "answer": "Kabir said that they were tired.",
+        "explanation": "Use the appropriate pronoun and backshift; equivalent wording is acceptable."
+      },
+      {
+        "id": "M5-R01",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 15, 21, 27, 33, __.",
+        "answer": "39",
+        "explanation": "Add the same difference each time."
+      },
+      {
+        "id": "M5-R02",
+        "topic": "Number series",
+        "category": "mock",
+        "prompt": "Find the next term: 11, 22, 44, 88, __.",
+        "answer": "176",
+        "explanation": "Each term is twice the previous term."
+      },
+      {
+        "id": "M5-R03",
+        "topic": "Letter series",
+        "category": "mock",
+        "prompt": "Find the next letter: F, H, J, L, __.",
+        "answer": "N",
+        "explanation": "Advance two alphabet positions each time."
+      },
+      {
+        "id": "M5-R04",
+        "topic": "Coding and decoding",
+        "category": "mock",
+        "prompt": "Each letter is shifted forward 2 places, wrapping after Z. How is RED coded?",
+        "answer": "TGF",
+        "explanation": "Shift each letter forward by two."
+      },
+      {
+        "id": "M5-R05",
+        "topic": "Directions",
+        "category": "mock",
+        "prompt": "A person walks 6 km north and 8 km east. How far from the start in a straight line?",
+        "answer": "10 km",
+        "explanation": "Apply the 3-4-5 right triangle."
+      },
+      {
+        "id": "M5-R06",
+        "topic": "Ranking",
+        "category": "mock",
+        "prompt": "In a line of 28 people, Tara is at position 11 from the front. What is her rank from the back?",
+        "answer": "18",
+        "explanation": "Total minus front rank plus one."
+      },
+      {
+        "id": "M5-R07",
+        "topic": "Calendar",
+        "category": "mock",
+        "prompt": "If today is Monday, what weekday is 14 days later when n = 7?",
+        "answer": "Monday",
+        "explanation": "Reduce the day offset modulo 7."
+      },
+      {
+        "id": "M5-R08",
+        "topic": "Syllogism",
+        "category": "mock",
+        "prompt": "All oaks are trees. No trees are rocks. Can any oaks be rocks?",
+        "answer": "No",
+        "explanation": "A subset of trees cannot overlap the set of rocks."
+      },
+      {
+        "id": "M5-R09",
+        "topic": "Clocks",
+        "category": "mock",
+        "prompt": "At exactly 10:00, what is the smaller angle between the clock hands?",
+        "answer": "60°",
+        "explanation": "Each hour mark is 30 degrees from 12."
+      },
+      {
+        "id": "M5-R10",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "Q is before W; Y is after W; V is before Q. What is the order?",
+        "answer": "V, Q, W, Y",
+        "explanation": "Combine the three before/after constraints."
+      },
+      {
+        "id": "M5-R11",
+        "topic": "Sets",
+        "category": "mock",
+        "prompt": "Of 25 people, 10 like tea, 12 like coffee, and 4 like both. How many like at least one?",
+        "answer": "18",
+        "explanation": "Add the two counts and subtract the overlap."
+      },
+      {
+        "id": "M5-R12",
+        "topic": "Cube",
+        "category": "mock",
+        "prompt": "A cube is painted on every face and cut into 3375 equal cubes. How many small cubes have exactly three painted faces?",
+        "answer": "8",
+        "explanation": "There are eight corner cubes."
+      },
+      {
+        "id": "M5-AQ01",
+        "topic": "Weighted average",
+        "category": "mock",
+        "prompt": "A class has 16 students averaging 60 and 6 averaging 80. What is the combined mean?",
+        "answer": "720/11",
+        "explanation": "Weight each mean by its group size."
+      },
+      {
+        "id": "M5-AQ02",
+        "topic": "Time and work",
+        "category": "mock",
+        "prompt": "A finishes a job in 42 days and B in 84 days. How many days together?",
+        "answer": "28",
+        "explanation": "Add the two work rates and invert the result."
+      },
+      {
+        "id": "M5-AQ03",
+        "topic": "Probability",
+        "category": "mock",
+        "prompt": "A bag has 6 red and 5 blue balls. Two are drawn without replacement. What is the probability both are red?",
+        "answer": "3/11",
+        "explanation": "Multiply the first-red probability by the conditional second-red probability."
+      },
+      {
+        "id": "M5-AQ04",
+        "topic": "Permutations",
+        "category": "mock",
+        "prompt": "7 distinct books are arranged in a row. Two named books must be adjacent. How many arrangements?",
+        "answer": "1440",
+        "explanation": "Treat the pair as one block and count its two internal orders."
+      },
+      {
+        "id": "M5-AR01",
+        "topic": "Set reasoning",
+        "category": "mock",
+        "prompt": "Of 27 people, 15 like tea, 15 like coffee, and 5 like both. How many like at least one?",
+        "answer": "25",
+        "explanation": "Add the set sizes and subtract the overlap."
+      },
+      {
+        "id": "M5-AR02",
+        "topic": "Ordering",
+        "category": "mock",
+        "prompt": "F is before M; M is before Z; A is after Z. Which is second among these four?",
+        "answer": "M",
+        "explanation": "The only order is the first letter, M, Z, A; the first letter is B–F."
+      },
+      {
+        "id": "M5-AR03",
+        "topic": "Circular seating",
+        "category": "mock",
+        "prompt": "Six people sit equally spaced around a circle. B is immediately clockwise from A and D is opposite A. How many people sit between B and D clockwise?",
+        "answer": "1",
+        "explanation": "From B to D clockwise there is one intervening seat."
+      },
+      {
+        "id": "M5-AR04",
+        "topic": "Data sufficiency",
+        "category": "mock",
+        "prompt": "Find integer x. I: x > 11. II: x < 13. Is either statement alone sufficient?",
+        "answer": "Both together; neither alone",
+        "explanation": "Together the only integer is 12."
+      },
+      {
+        "id": "M1-C1",
+        "topic": "Adjacent equal pairs",
+        "category": "mock",
+        "prompt": "Read one line s. Count adjacent positions i and i+1 with the same character. Example: aabbb → 3.",
+        "answer": "Compare neighbors in one pass. O(n) time, O(1) extra space.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M1-C2",
+        "topic": "Sum even indices",
+        "category": "mock",
+        "prompt": "Read N followed by N integers. Sum values at zero-based even indices. Example: 5 / 3 1 4 1 5 → 12.",
+        "answer": "Traverse i=0,2,...; use long for the sum. O(n), O(1).",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M2-C1",
+        "topic": "Longest increasing run",
+        "category": "mock",
+        "prompt": "Read N≥1 and N integers. Return the length of the longest strictly increasing contiguous run. Example: 6 / 2 4 6 1 3 5 → 3.",
+        "answer": "Keep current and best run lengths; reset when a[i] <= a[i−1]. O(n), O(1).",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M2-C2",
+        "topic": "First unique character",
+        "category": "mock",
+        "prompt": "Read one lowercase word. Return its first non-repeating character, or -1 if none. Example: swiss → w.",
+        "answer": "Count characters, then scan in original order. O(n), O(1) for fixed alphabet.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M3-C1",
+        "topic": "Rotate left",
+        "category": "mock",
+        "prompt": "Read N≥1, K≥0 and N integers. Rotate left by K and print the result. Example: 5 2 / 1 2 3 4 5 → 3 4 5 1 2.",
+        "answer": "Reduce K modulo N, then output from K to N−1 and 0 to K−1. O(n) time.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M3-C2",
+        "topic": "Count target pairs",
+        "category": "mock",
+        "prompt": "Read N, target T and N integers. Count index pairs i<j with a[i]+a[j]=T. Example: 4 5 / 1 4 2 3 → 2.",
+        "answer": "For each value, add the prior frequency of T−value, then increment its count. Expected O(n) time and O(n) space.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M4-C1",
+        "topic": "Count distinct",
+        "category": "mock",
+        "prompt": "Read N and N integers. Print the number of distinct values. Example: 6 / 2 1 2 3 1 4 → 4.",
+        "answer": "Insert into a HashSet. Expected O(n) time and O(n) space.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M4-C2",
+        "topic": "Reverse each word",
+        "category": "mock",
+        "prompt": "Read one line with words separated by single spaces. Reverse each word without changing word order. Example: java is fun → avaj si nuf.",
+        "answer": "Split on spaces, reverse each word with StringBuilder, join with spaces. O(n) time.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M5-C1",
+        "topic": "Common prefix",
+        "category": "mock",
+        "prompt": "Read N≥1 followed by N lowercase words. Print their longest common prefix; print an empty line if none. Example: 3 / flower flow flight → fl.",
+        "answer": "Shrink a prefix while comparing each word, or compare character columns. O(total characters) time.",
+        "explanation": "Test sample and boundary cases."
+      },
+      {
+        "id": "M5-C2",
+        "topic": "Maximum subarray",
+        "category": "mock",
+        "prompt": "Read N≥1 and N integers. Print the maximum sum of a nonempty contiguous subarray. Example: 8 / -2 1 -3 4 -1 2 1 -5 → 6.",
+        "answer": "Kadane: best ending here = max(value, previous ending + value); track global best. Use long. O(n), O(1).",
+        "explanation": "Test sample and boundary cases."
+      }
+    ]
+  }
+]
