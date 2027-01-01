@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive TCS NQT daily study roadmap for Aptitude, Reasoning, Verbal Ability, and Java coding with timers and progress tracking." />
+  <title>TCS NQT Interactive Study Roadmap</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <h1>TCS NQT Study Roadmap</h1>
+        <p class="brand-sub">Daily plan for Aptitude (from zero) and Java Coding</p>
+      </div>
+      <div class="topbar-stats">
+        <div class="stat-pill">
+          <span>Days done</span>
+          <strong id="days-done-stat">0 / 1</strong>
+        </div>
+        <div class="stat-pill">
+          <span>Tasks done</span>
+          <strong id="tasks-done-stat">0 / 5</strong>
+        </div>
+        <button type="button" class="btn-secondary" id="export-btn">Export progress</button>
+      </div>
+    </header>
+
+    <nav class="phase-bar" aria-label="Filter by phase">
+      <button type="button" class="phase-btn active" data-phase="all">All assigned days</button>
+      <button type="button" class="phase-btn" data-phase="1">Phase 1: Foundations</button>
+      <button type="button" class="phase-btn" data-phase="2">Phase 2: Word Problems &amp; DSA</button>
+      <button type="button" class="phase-btn" data-phase="3">Phase 3: Advanced</button>
+      <button type="button" class="phase-btn" data-phase="4">Phase 4: Mocks &amp; Revision</button>
+    </nav>
+
+    <main class="workspace">
+      <aside class="day-sidebar" aria-label="Daily schedule list">
+        <div class="sidebar-head">
+          <span>Daily schedule</span>
+          <span id="sidebar-count">1 day</span>
+        </div>
+        <div class="day-list" id="day-list"></div>
+      </aside>
+
+      <section class="day-panel" id="day-panel" aria-live="polite">
+        <noscript>
+          <div class="task-block">
+            <h2>JavaScript required</h2>
+            <p>Enable JavaScript to use the interactive 45-day TCS NQT roadmap, timer, and progress tracker.</p>
+          </div>
+        </noscript>
+      </section>
+    </main>
+  </div>
+
+  <script src="curriculum.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
