@@ -1,4 +1,5 @@
 import { EventEmitter } from 'node:events';
+import { PassThrough } from 'node:stream';
 import { connectDB } from '../../server/src/config/db.js';
 import { createApp } from '../../server/src/app.js';
 
@@ -7,7 +8,7 @@ const app = createApp();
 export const handler = async (event) => {
   await connectDB();
 
-  return new Promise((resolve) => {
+  return new Promise((resolve, reject) => {
     const rawPath = event.path || '/';
     const cleanPath = rawPath.replace(/^\/\.netlify\/functions\/api/, '/api');
     const qs = event.rawQuery ? `?${event.rawQuery}` : '';
@@ -17,21 +18,23 @@ export const handler = async (event) => {
       ? Buffer.from(event.body, event.isBase64Encoded ? 'base64' : 'utf8')
       : Buffer.alloc(0);
 
-    const req = new EventEmitter();
+    const req = new PassThrough();
     req.url = url;
     req.originalUrl = url;
     req.method = event.httpMethod || 'GET';
     req.headers = Object.fromEntries(
       Object.entries(event.headers || {}).map(([k, v]) => [k.toLowerCase(), v])
     );
-    req.connection = { encrypted: true };
-    req.socket = { encrypted: true };
+    req.connection = { encrypted: true, remoteAddress: '127.0.0.1' };
+    req.socket = { encrypted: true, remoteAddress: '127.0.0.1' };
+    req.httpVersion = '1.1';
 
     const chunks = [];
     const headersOut = {};
     const res = new EventEmitter();
     res.statusCode = 200;
     res.locals = {};
+    res.headersSent = false;
     res.setHeader = (name, value) => {
       headersOut[name.toLowerCase()] = value;
     };
@@ -52,6 +55,7 @@ export const handler = async (event) => {
     };
     res.end = (chunk) => {
       if (chunk) chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(String(chunk)));
+      res.headersSent = true;
       const multiValueHeaders = {};
       const singleHeaders = {};
       for (const [k, v] of Object.entries(headersOut)) {
@@ -66,13 +70,15 @@ export const handler = async (event) => {
       });
     };
 
-    app(req, res);
-
-    process.nextTick(() => {
+    try {
+      app(req, res);
       if (bodyBuffer.length > 0) {
-        req.emit('data', bodyBuffer);
+        req.end(bodyBuffer);
+      } else {
+        req.end();
       }
-      req.emit('end');
-    });
+    } catch (err) {
+      reject(err);
+    }
   });
 };
