@@ -1,6 +1,5 @@
 // TCS NQT Daily Study Roadmap
-// Tailored for: 0 knowledge in Aptitude, Basics in Java Coding
-// Flow: Apna lesson -> matching TUF easy/medium test -> TUF NQT coding sheet
+// Two tracks per day: Apti Prep (Quant, Reasoning, Verbal) + Coding Prep (Java)
 
 const CURRICULUM = [
   {
@@ -14,19 +13,24 @@ const CURRICULUM = [
     blocks: [
       {
         id: "quant",
+        track: "apti",
         title: "1. Quantitative",
         minutes: 40,
         resources: [
+          { label: "Khan Academy: Intro to fractions", url: "https://www.youtube.com/watch?v=7Y2UC95U1ls", note: "watch the full video." },
+          { label: "Khan Academy: Fraction to decimal", url: "https://www.youtube.com/watch?v=Y1V5mZaMfTk", note: "watch the full video." },
+          { label: "CareerRide: Fractions & decimals", url: "https://www.youtube.com/watch?v=tnc9ojITRg4&t=61s", note: "watch 1:01-7:53 only." },
           { label: "Apna College: Quantitative #2 Simplification", url: "https://www.apnacollege.in/", note: "watch 0:00-20:00. We will finish the lesson next session." },
           { label: "TUF Simplification Set 1", url: "https://takeuforward.org/practice-test/aptitude/quant-simplification-basic?source=quantitative&topic=quant-simplification", note: "solve the first 3-5 questions and note mistakes." },
           { label: "Reference: CareerRide Simplification", url: "https://www.youtube.com/watch?v=ZuMJFleXmiw", note: "reference only (don't watch both today)." },
           { label: "Reference: Yash Jain TCS one-shot", url: "https://www.youtube.com/watch?v=912yLXYWYqM", note: "reference only; exact topic timestamps aren't verified." }
         ],
-        practice: "Solve the first 3-5 questions on TUF Simplification Set 1 and note any mistakes.",
-        answer: "Apply BODMAS strictly: Brackets -> Orders/Powers -> Division/Multiplication (left to right) -> Addition/Subtraction."
+        practice: "Fractions & decimals: simplify 12/18; convert 3/4 to decimal; convert 0.35 to a fraction; add 2/3 + 1/4; compare 5/8 and 3/5. Then solve the first 3-5 questions on TUF Simplification Set 1.",
+        answer: "12/18 = 2/3 | 3/4 = 0.75 | 0.35 = 7/20 | 2/3 + 1/4 = 11/12 | 5/8 (0.625) > 3/5 (0.60). For Simplification, apply BODMAS strictly."
       },
       {
         id: "reasoning",
+        track: "apti",
         title: "2. Reasoning",
         minutes: 30,
         resources: [
@@ -38,6 +42,7 @@ const CURRICULUM = [
       },
       {
         id: "verbal",
+        track: "apti",
         title: "3. Verbal",
         minutes: 25,
         resources: [
@@ -49,6 +54,7 @@ const CURRICULUM = [
       },
       {
         id: "java",
+        track: "coding",
         title: "4. Java coding",
         minutes: 60,
         resources: [

@@ -5,6 +5,7 @@
 
   const defaultState = () => ({
     selectedDay: 1,
+    activeTrack: "all",
     completed: {},
     logs: {}
   });
@@ -16,6 +17,7 @@
       const parsed = JSON.parse(raw);
       return {
         selectedDay: parsed.selectedDay || 1,
+        activeTrack: parsed.activeTrack || "all",
         completed: parsed.completed || {},
         logs: parsed.logs || {}
       };
@@ -139,44 +141,53 @@
       stuck: ""
     };
 
-    const blocksHtml = dayObj.blocks
-      .map((block) => {
-        const key = `${dayObj.day}-${block.id}`;
-        const isDone = Boolean(state.completed[key]);
-        const resourcesHtml = block.resources
-          .map(
-            (r) =>
-              `<li class="res-item"><a href="${escapeAttr(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)}</a> <span class="res-note">${escapeHtml(r.note)}</span></li>`
-          )
-          .join("");
+    const renderBlock = (block) => {
+      const key = `${dayObj.day}-${block.id}`;
+      const isDone = Boolean(state.completed[key]);
+      const resourcesHtml = block.resources
+        .map(
+          (r) =>
+            `<li class="res-item"><a href="${escapeAttr(r.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.label)}</a> <span class="res-note">${escapeHtml(r.note)}</span></li>`
+        )
+        .join("");
 
-        return `
-          <article class="row${isDone ? " done" : ""}">
-            <div class="row-head">
-              <label class="check-label">
-                <input type="checkbox" class="check-box" data-task-key="${escapeAttr(key)}" ${isDone ? "checked" : ""} />
-                <span>${escapeHtml(block.title)}</span>
-                <span class="row-mins">${block.minutes}m</span>
-              </label>
-              <button type="button" class="btn-ghost start-block-timer" data-minutes="${block.minutes}" data-label="${escapeAttr(block.title)}">Start ${block.minutes}m</button>
-            </div>
-            <div class="row-body">
-              <ul class="res-list">${resourcesHtml}</ul>
-              <p class="practice-line">${escapeHtml(block.practice)}</p>
-              <button type="button" class="answer-btn" aria-expanded="false">Show answer</button>
-              <div class="answer-text" hidden>${escapeHtml(block.answer)}</div>
-            </div>
-          </article>
-        `;
-      })
-      .join("");
+      return `
+        <article class="row${isDone ? " done" : ""}">
+          <div class="row-head">
+            <label class="check-label">
+              <input type="checkbox" class="check-box" data-task-key="${escapeAttr(key)}" ${isDone ? "checked" : ""} />
+              <span>${escapeHtml(block.title)}</span>
+              <span class="row-mins">${block.minutes}m</span>
+            </label>
+            <button type="button" class="btn-ghost start-block-timer" data-minutes="${block.minutes}" data-label="${escapeAttr(block.title)}">Start ${block.minutes}m</button>
+          </div>
+          <div class="row-body">
+            <ul class="res-list">${resourcesHtml}</ul>
+            <p class="practice-line">${escapeHtml(block.practice)}</p>
+            <button type="button" class="answer-btn" aria-expanded="false">Show answer</button>
+            <div class="answer-text" hidden>${escapeHtml(block.answer)}</div>
+          </div>
+        </article>
+      `;
+    };
+
+    const aptiBlocks = dayObj.blocks.filter((b) => (b.track || "apti") === "apti");
+    const codingBlocks = dayObj.blocks.filter((b) => b.track === "coding");
+
+    let sectionsHtml = "";
+    if ((state.activeTrack === "all" || state.activeTrack === "apti") && aptiBlocks.length) {
+      sectionsHtml += `<div class="track-heading">Apti Prep</div>${aptiBlocks.map(renderBlock).join("")}`;
+    }
+    if ((state.activeTrack === "all" || state.activeTrack === "coding") && codingBlocks.length) {
+      sectionsHtml += `<div class="track-heading">Coding Prep</div>${codingBlocks.map(renderBlock).join("")}`;
+    }
 
     const reviewKey = `${dayObj.day}-review`;
     const reviewDone = Boolean(state.completed[reviewKey]);
 
     panel.innerHTML = `
       <div class="rule-strip">${escapeHtml(dayObj.rule)}</div>
-      ${blocksHtml}
+      ${sectionsHtml}
       <article class="row${reviewDone ? " done" : ""}">
         <div class="row-head">
           <label class="check-label">
@@ -264,6 +275,17 @@
   }
 
   function bindGlobalControls() {
+    document.querySelectorAll("[data-track]").forEach((btn) => {
+      btn.classList.toggle("active", btn.getAttribute("data-track") === state.activeTrack);
+      btn.addEventListener("click", () => {
+        state.activeTrack = btn.getAttribute("data-track");
+        saveState();
+        document.querySelectorAll("[data-track]").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderDayPanel();
+      });
+    });
+
     const select = document.getElementById("day-select");
     if (select) {
       select.addEventListener("change", () => {

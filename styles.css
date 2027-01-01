@@ -169,6 +169,27 @@ select:disabled {
   border-color: var(--border-strong);
 }
 
+.btn-ghost.active {
+  background: var(--ink);
+  color: var(--surface);
+  border-color: var(--ink);
+}
+
+.track-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.track-heading {
+  padding: 8px 16px;
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
 .btn-accent {
   background: var(--accent);
   color: var(--accent-ink);
