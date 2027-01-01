@@ -1,6 +1,6 @@
 // TCS NQT Daily Study Roadmap
 // Tailored for: 0 knowledge in Aptitude, Basics in Java Coding
-// Days are added progressively as each day is completed.
+// Flow: Apna lesson -> matching TUF easy/medium test -> TUF NQT coding sheet
 
 const CURRICULUM = [
   {
@@ -9,50 +9,55 @@ const CURRICULUM = [
     phase: 1,
     phaseName: "Phase 1: Foundations",
     totalTime: "2 h 45 min",
-    focus: "Fractions & Decimals, Number Series, Subject-Verb Agreement, Java I/O",
-    rule: "Follow this exact order. The times include practice, not just videos. Don't open any other playlist today.",
+    focus: "Simplification, Number Series, Spotting Errors, Sum of Digits & Palindrome",
+    rule: "Do these in order. Learn first, then solve. The times include practice.",
     blocks: [
       {
-        id: "maths",
-        title: "1. Maths",
+        id: "quant",
+        title: "1. Quantitative",
         minutes: 40,
         resources: [
-          { label: "Khan Academy: Intro to fractions", url: "https://www.youtube.com/watch?v=7Y2UC95U1ls", note: "watch the full video." },
-          { label: "Khan Academy: Fraction to decimal", url: "https://www.youtube.com/watch?v=Y1V5mZaMfTk", note: "watch the full video." },
-          { label: "CareerRide: Fractions & decimals", url: "https://www.youtube.com/watch?v=tnc9ojITRg4&t=61s", note: "watch 1:01 to 7:53 only." }
+          { label: "Apna College: Quantitative #2 Simplification", url: "https://www.apnacollege.in/", note: "watch 0:00-20:00. We will finish the lesson next session." },
+          { label: "TUF Simplification Set 1", url: "https://takeuforward.org/practice-test/aptitude/quant-simplification-basic?source=quantitative&topic=quant-simplification", note: "solve the first 3-5 questions and note mistakes." },
+          { label: "Reference: CareerRide Simplification", url: "https://www.youtube.com/watch?v=ZuMJFleXmiw", note: "reference only (don't watch both today)." },
+          { label: "Reference: Yash Jain TCS one-shot", url: "https://www.youtube.com/watch?v=912yLXYWYqM", note: "reference only; exact topic timestamps aren't verified." }
         ],
-        practice: "Solve: simplify 12/18; convert 3/4 to decimal; convert 0.35 to a fraction; add 2/3 + 1/4; compare 5/8 and 3/5.",
-        answer: "12/18 = 2/3 | 3/4 = 0.75 | 0.35 = 7/20 | 2/3 + 1/4 = 11/12 | 5/8 (0.625) > 3/5 (0.60)"
+        practice: "Solve the first 3-5 questions on TUF Simplification Set 1 and note any mistakes.",
+        answer: "Apply BODMAS strictly: Brackets -> Orders/Powers -> Division/Multiplication (left to right) -> Addition/Subtraction."
       },
       {
         id: "reasoning",
         title: "2. Reasoning",
         minutes: 30,
         resources: [
-          { label: "Yash Jain: Number & Letter Series", url: "https://www.youtube.com/watch?v=x2LxYe4_d0w", note: "watch 0:00 to 20:00 only. Focus on number patterns." }
+          { label: "Apna College: Logical Reasoning #1 Number Series", url: "https://www.apnacollege.in/", note: "watch 0:00-20:00." },
+          { label: "TUF Alphanumeric Series Set 1", url: "https://takeuforward.org/practice-test/aptitude/logical-series-completion-basic?topic=logical-series-completion&source=logical", note: "solve 3 number-series questions." }
         ],
-        practice: "Find the next number: 3, 6, 9, 12, __; 2, 4, 8, 16, __; 3, 6, 10, 15, __.",
-        answer: "15 (+3 each) | 32 (x2 each) | 21 (+3, +4, +5, +6)"
+        practice: "Solve 3 number-series questions on TUF Alphanumeric Series Set 1.",
+        answer: "Check first differences, second differences, multiplication/division ratios, and alternating series."
       },
       {
-        id: "english",
-        title: "3. English",
+        id: "verbal",
+        title: "3. Verbal",
         minutes: 25,
         resources: [
-          { label: "ChetChat: Subject-Verb Agreement", url: "https://www.youtube.com/watch?v=tH5QxA25xkk", note: "watch 0:00 to 18:45 only." }
+          { label: "Apna College: Verbal #1 Spotting Errors", url: "https://www.apnacollege.in/", note: "watch the full 17:39." },
+          { label: "TUF Spotting Errors Set 1", url: "https://takeuforward.org/practice-test/aptitude/verbal-spotting-errors-set-1?topic=verbal-spotting-errors&source=verbal", note: "try 3 questions." }
         ],
-        practice: "Write five sentences using is/are and has/have. Check that each verb matches its subject.",
-        answer: "Self-check: Singular subjects (He/She/Each/Everyone) take is/has; plural subjects (They/Students) take are/have."
+        practice: "Try 3 questions from TUF Spotting Errors Set 1.",
+        answer: "Check subject-verb agreement, tense consistency, articles, and prepositions first."
       },
       {
         id: "java",
-        title: "4. Java",
+        title: "4. Java coding",
         minutes: 60,
         resources: [
-          { label: "Kunal Kushwaha: Java input/output", url: "https://www.youtube.com/watch?v=TAtrPoaJ7gc", note: "watch 34:45-46:40, 55:08-59:47, then 1:04:39-1:07:30." }
+          { label: "Apna College: DSA #128 Reverse the given number", url: "https://www.apnacollege.in/", note: "watch 6:49." },
+          { label: "Striver: Palindrome Number", url: "https://youtu.be/1xNbjMdbjug?t=1230", note: "watch 20:30-23:38. Focus on the logic; write it in Java." },
+          { label: "TUF NQT Sheet: Number Logic & Prime Numbers", url: "https://takeuforward.org/blogs/interview-preparation/tcs-nqt-sheet?sidebar=0&open=17215", note: "solve Sum of Digits and Palindrome Number." }
         ],
-        practice: "Close the video. Write two programs in Java: (1) read two integers and print their sum; (2) read one integer and print Even or Odd. Test each with three inputs.",
-        answer: "Use Scanner sc = new Scanner(System.in); Print only the result (no 'Enter number:' prompts). Test with 0, negative numbers, and large values."
+        practice: "Solve Sum of Digits in a Given Number and Palindrome Number in Java. Test 0, 121 and 123; for palindrome, also test -121.",
+        answer: "Negative numbers like -121 are NOT palindromes (if n < 0 return false). Use n % 10 and n / 10 in a while loop; watch for integer overflow on reverse."
       }
     ],
     reviewMinutes: 10

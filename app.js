@@ -132,11 +132,11 @@
 
     const dayObj = CURRICULUM.find((d) => d.day === state.selectedDay) || CURRICULUM[0];
     const log = state.logs[String(dayObj.day)] || {
-      maths: "",
+      quant: "",
       reasoning: "",
-      english: "",
+      verbal: "",
       java: "",
-      doubt: ""
+      stuck: ""
     };
 
     const blocksHtml = dayObj.blocks
@@ -188,12 +188,12 @@
         </div>
         <div class="row-body">
           <div class="log-grid">
-            <input class="log-input" data-field="maths" type="text" aria-label="Maths score" placeholder="Maths (e.g. 4/5)" value="${escapeAttr(log.maths)}" />
-            <input class="log-input" data-field="reasoning" type="text" aria-label="Reasoning score" placeholder="Reasoning (e.g. 2/3)" value="${escapeAttr(log.reasoning)}" />
-            <input class="log-input" data-field="english" type="text" aria-label="English status" placeholder="English status" value="${escapeAttr(log.english)}" />
-            <input class="log-input" data-field="java" type="text" aria-label="Java status" placeholder="Java status" value="${escapeAttr(log.java)}" />
+            <input class="log-input" data-field="quant" type="text" aria-label="Quant score" placeholder="Quant (e.g. 4/5)" value="${escapeAttr(log.quant || "")}" />
+            <input class="log-input" data-field="reasoning" type="text" aria-label="Reasoning score" placeholder="Reasoning (e.g. 3/3)" value="${escapeAttr(log.reasoning || "")}" />
+            <input class="log-input" data-field="verbal" type="text" aria-label="Verbal score" placeholder="Verbal (e.g. 2/3)" value="${escapeAttr(log.verbal || "")}" />
+            <input class="log-input" data-field="java" type="text" aria-label="Java status" placeholder="Java: sum __, palindrome __" value="${escapeAttr(log.java || "")}" />
           </div>
-          <input class="log-input" data-field="doubt" type="text" aria-label="Doubt notes" placeholder="Doubt or topic to revisit" value="${escapeAttr(log.doubt)}" />
+          <input class="log-input" data-field="stuck" type="text" aria-label="Stuck on" placeholder="Stuck on: __" value="${escapeAttr(log.stuck || "")}" />
           <div class="log-actions">
             <button type="button" class="btn-accent" id="copy-report-btn">Copy report</button>
             <span class="copy-msg" id="copy-status" aria-live="polite"></span>
@@ -240,7 +240,7 @@
         const field = input.getAttribute("data-field");
         const dayKey = String(dayObj.day);
         if (!state.logs[dayKey]) {
-          state.logs[dayKey] = { maths: "", reasoning: "", english: "", java: "", doubt: "" };
+          state.logs[dayKey] = { quant: "", reasoning: "", verbal: "", java: "", stuck: "" };
         }
         state.logs[dayKey][field] = input.value;
         saveState();
@@ -252,7 +252,7 @@
     if (copyBtn) {
       copyBtn.addEventListener("click", async () => {
         const log = state.logs[String(dayObj.day)] || {};
-        const report = `Maths ${log.maths || "-"} | Reasoning ${log.reasoning || "-"} | English: ${log.english || "-"} | Java: ${log.java || "-"} | Doubt: ${log.doubt || "none"}`;
+        const report = `Quant ${log.quant || "__/5"} | Reasoning ${log.reasoning || "__/3"} | Verbal ${log.verbal || "__/3"} | Java: ${log.java || "sum __, palindrome __"} | Stuck on: ${log.stuck || "none"}`;
         try {
           await navigator.clipboard.writeText(report);
           if (copyStatus) copyStatus.textContent = "Copied";
